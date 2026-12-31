@@ -1,5 +1,5 @@
 {
-  "_timestamp": "2026-12-30T18:16:17.976592",
+  "_timestamp": "2026-12-31T00:19:19.801732",
   "d001": {
     "rate": null,
     "level": null,
@@ -9,24 +9,24 @@
   },
   "d002": {
     "rate": 0,
-    "level": 744.23,
+    "level": 744.28,
     "inflow": 30.1,
     "outflow": 2.7,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d003": {
     "rate": 97,
-    "level": 284.85,
-    "inflow": 10.37,
-    "outflow": 15.42,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 284.82,
+    "inflow": 9.94,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d004": {
     "rate": 67.5,
     "level": 390.12,
     "inflow": 16.55,
     "outflow": 16.55,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d005": {
     "rate": null,
@@ -37,115 +37,115 @@
   },
   "d006": {
     "rate": 0,
-    "level": 495.32,
-    "inflow": 62,
-    "outflow": 41,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 495.35,
+    "inflow": 3,
+    "outflow": 3,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d007": {
     "rate": 0,
-    "level": 252.24,
-    "inflow": 125,
+    "level": 252.58,
+    "inflow": 242,
     "outflow": 157,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d008": {
     "rate": 100,
-    "level": 318.74,
-    "inflow": 15.81,
+    "level": 318.81,
+    "inflow": 14.23,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d009": {
-    "rate": 74.2,
-    "level": 177.87,
-    "inflow": 113.33,
-    "outflow": 183.1,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 74.4,
+    "level": 177.89,
+    "inflow": 186.49,
+    "outflow": 69.1,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d010": {
-    "rate": 98.5,
+    "rate": 98.4,
     "level": 849.62,
     "inflow": 6.39,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d011": {
     "rate": 72.4,
     "level": 513.38,
     "inflow": 8.04,
-    "outflow": 8.05,
-    "updatedAt": "2026/12/30 18:00"
+    "outflow": 8.06,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d012": {
-    "rate": 83.2,
-    "level": 458.63,
+    "rate": 83.5,
+    "level": 458.74,
     "inflow": 24.41,
-    "outflow": 0.42,
-    "updatedAt": "2026/12/31 03:10"
+    "outflow": 28.35,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d030": {
     "rate": 67.5,
-    "level": 288.57,
-    "inflow": 10.63,
+    "level": 288.58,
+    "inflow": 6.3,
     "outflow": 2.32,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d014": {
     "rate": 58.5,
-    "level": 545.91,
-    "inflow": 0.51,
+    "level": 545.94,
+    "inflow": 2.55,
     "outflow": 0.51,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d015": {
     "rate": 67.7,
-    "level": 377.19,
+    "level": 377.2,
     "inflow": 0.72,
     "outflow": 0.72,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d016": {
     "rate": 97.5,
     "level": 582.24,
-    "inflow": 0,
+    "inflow": 4.96,
     "outflow": 4.96,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d017": {
-    "rate": 93.5,
-    "level": 357.29,
-    "inflow": 1.42,
-    "outflow": 2.35,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 93.4,
+    "level": 357.27,
+    "inflow": 1.52,
+    "outflow": 2.34,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d018": {
     "rate": 96.3,
     "level": 254,
-    "inflow": 7.1,
-    "outflow": 7.1,
-    "updatedAt": "2026/12/30 18:10"
+    "inflow": 6.9,
+    "outflow": 6.9,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d019": {
-    "rate": 96.3,
-    "level": 344.59,
-    "inflow": 6.29,
-    "outflow": 15.69,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 96.1,
+    "level": 344.55,
+    "inflow": 9.4,
+    "outflow": 15.61,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d020": {
     "rate": 46.6,
-    "level": 270.34,
-    "inflow": 2.99,
-    "outflow": 0.32,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 270.35,
+    "inflow": 2.96,
+    "outflow": 8.31,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d021": {
-    "rate": 38.8,
-    "level": 456.57,
-    "inflow": 3.63,
-    "outflow": 13.2,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 38.5,
+    "level": 456.44,
+    "inflow": 3.24,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d022": {
     "rate": null,
@@ -155,123 +155,123 @@
     "updatedAt": null
   },
   "d023": {
-    "rate": 45.2,
-    "level": 259.9,
-    "inflow": 2.89,
-    "outflow": 6.09,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 44.9,
+    "level": 259.82,
+    "inflow": 2.69,
+    "outflow": 6.1,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d024": {
-    "rate": 90.1,
-    "level": 291.26,
-    "inflow": 6.06,
-    "outflow": 9.11,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 90,
+    "level": 291.24,
+    "inflow": 6.33,
+    "outflow": 9.09,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d025": {
     "rate": 100,
-    "level": 296.92,
-    "inflow": 5.27,
-    "outflow": 7.97,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 296.9,
+    "inflow": 4.12,
+    "outflow": 7.92,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d026": {
-    "rate": 83.4,
-    "level": 324.19,
-    "inflow": 4.14,
-    "outflow": 1.75,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 83.6,
+    "level": 324.22,
+    "inflow": 5.12,
+    "outflow": 1.73,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d027": {
     "rate": 59.4,
-    "level": 597.86,
-    "inflow": 4.33,
+    "level": 597.87,
+    "inflow": 0.49,
     "outflow": 0.49,
-    "updatedAt": "2026/12/30 18:10"
+    "updatedAt": "2026/12/31 00:10"
   },
   "d028": {
-    "rate": 73.8,
-    "level": 581.85,
-    "inflow": 6.97,
+    "rate": 73.9,
+    "level": 581.86,
+    "inflow": 5.91,
     "outflow": 1.69,
-    "updatedAt": "2026/12/30 18:10"
+    "updatedAt": "2026/12/31 00:10"
   },
   "d029": {
-    "rate": 77.6,
-    "level": 232.88,
+    "rate": 77.8,
+    "level": 232.9,
     "inflow": 16.3,
     "outflow": 16.3,
-    "updatedAt": "2026/12/30 18:10"
+    "updatedAt": "2026/12/31 00:10"
   },
   "d943": {
-    "rate": 59.7,
-    "level": 43.73,
-    "inflow": 18.76,
-    "outflow": 12.87,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 61.5,
+    "level": 43.79,
+    "inflow": 19.45,
+    "outflow": 12.91,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d013": {
-    "rate": 90,
-    "level": 378.34,
-    "inflow": 1.4,
-    "outflow": 5.48,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 89.9,
+    "level": 378.3,
+    "inflow": 1.38,
+    "outflow": 0.5,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d033": {
-    "rate": 54,
-    "level": 404.27,
-    "inflow": 3.77,
-    "outflow": 11.1,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 53.9,
+    "level": 404.25,
+    "inflow": 11.11,
+    "outflow": 11.11,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d035": {
-    "rate": 46.7,
-    "level": 795.46,
-    "inflow": 6.83,
-    "outflow": 16.66,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 46.3,
+    "level": 795.36,
+    "inflow": 1.37,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d031": {
-    "rate": 30.9,
-    "level": 332.4,
-    "inflow": 9.1,
+    "rate": 31,
+    "level": 332.44,
+    "inflow": 8.42,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d944": {
-    "rate": 33,
-    "level": 304.42,
+    "rate": 33.1,
+    "level": 304.44,
     "inflow": 3.04,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d036": {
-    "rate": 43,
-    "level": 243.26,
-    "inflow": 9.7,
+    "rate": 42.9,
+    "level": 243.25,
+    "inflow": 10.11,
     "outflow": 10.11,
-    "updatedAt": "2026/12/30 18:10"
+    "updatedAt": "2026/12/31 00:10"
   },
   "d037": {
-    "rate": 97.4,
-    "level": 155.48,
-    "inflow": 3.29,
+    "rate": 97.3,
+    "level": 155.47,
+    "inflow": 3.35,
     "outflow": 3.62,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d038": {
     "rate": 0,
     "level": 115.93,
-    "inflow": 0.27,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 0,
+    "outflow": 0.01,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d039": {
-    "rate": 62.5,
-    "level": 387.04,
-    "inflow": 13.74,
-    "outflow": 33.73,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 62.2,
+    "level": 386.93,
+    "inflow": 15.38,
+    "outflow": 0.86,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d040": {
     "rate": null,
@@ -283,65 +283,65 @@
   "d041": {
     "rate": 0,
     "level": 238.62,
-    "inflow": 0,
+    "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d042": {
     "rate": 0,
-    "level": 88.3,
-    "inflow": 48.96,
-    "outflow": 52.44,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 88.32,
+    "inflow": 55.99,
+    "outflow": 52.47,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d043": {
-    "rate": 53,
-    "level": 216.8,
-    "inflow": 14.87,
-    "outflow": 41.9,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 51.7,
+    "level": 216.52,
+    "inflow": 24.32,
+    "outflow": 41.6,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d044": {
     "rate": 100,
     "level": 201.66,
     "inflow": 0.18,
     "outflow": 0.18,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d045": {
     "rate": 0,
-    "level": 229.59,
-    "inflow": 3.94,
+    "level": 229.47,
+    "inflow": 3.11,
     "outflow": 7.03,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d046": {
-    "rate": 75.6,
-    "level": 269.55,
-    "inflow": 0.34,
+    "rate": 75.4,
+    "level": 269.5,
+    "inflow": 0.37,
     "outflow": 0.86,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d047": {
-    "rate": 76.2,
-    "level": 266.83,
-    "inflow": 13.2,
-    "outflow": 21.01,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 76.5,
+    "level": 266.91,
+    "inflow": 21.03,
+    "outflow": 21,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d048": {
-    "rate": 69.1,
-    "level": 327.24,
-    "inflow": 7.82,
+    "rate": 69,
+    "level": 327.22,
+    "inflow": 9.68,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d049": {
-    "rate": 35.2,
-    "level": 137.5,
-    "inflow": 21.77,
-    "outflow": 6,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 34.9,
+    "level": 137.39,
+    "inflow": 21.3,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d050": {
     "rate": null,
@@ -355,42 +355,42 @@
     "level": 36.47,
     "inflow": 40,
     "outflow": 40,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d052": {
-    "rate": 98.6,
-    "level": 210.3,
-    "inflow": 10.43,
-    "outflow": 9.17,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 98.7,
+    "level": 210.31,
+    "inflow": 9.5,
+    "outflow": 8.9,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d053": {
     "rate": 100,
     "level": 231.65,
-    "inflow": 5.88,
-    "outflow": 6.6,
-    "updatedAt": "2026/12/31 03:10"
+    "inflow": 5.93,
+    "outflow": 6.64,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d054": {
     "rate": 94.6,
     "level": 104.37,
     "inflow": 4.42,
-    "outflow": 4.63,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 4.8,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d055": {
-    "rate": 97.6,
-    "level": 286.01,
-    "inflow": 0.38,
-    "outflow": 0.38,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 97.8,
+    "level": 286.05,
+    "inflow": 0.81,
+    "outflow": 0.37,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d056": {
-    "rate": 99.9,
-    "level": 182.78,
-    "inflow": 2.19,
-    "outflow": 2.76,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 99.8,
+    "level": 182.77,
+    "inflow": 2.69,
+    "outflow": 2.69,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d057": {
     "rate": null,
@@ -402,65 +402,65 @@
   "d058": {
     "rate": 96.8,
     "level": 148.31,
-    "inflow": 2.44,
+    "inflow": 2.48,
     "outflow": 2.58,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d059": {
-    "rate": 97.2,
-    "level": 190.84,
-    "inflow": 9.45,
+    "rate": 97.1,
+    "level": 190.83,
+    "inflow": 9.29,
     "outflow": 9.99,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d060": {
-    "rate": 87.6,
-    "level": 132.54,
-    "inflow": 14.02,
-    "outflow": 15.44,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 87.4,
+    "level": 132.51,
+    "inflow": 12.85,
+    "outflow": 14.65,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d061": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d145": {
     "rate": 97.9,
     "level": 300.56,
     "inflow": 1.94,
-    "outflow": 2.16,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 2.15,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d063": {
     "rate": 0,
-    "level": 253.63,
-    "inflow": 294,
-    "outflow": 221,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 253.78,
+    "inflow": 45,
+    "outflow": 99,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d064": {
     "rate": 0,
-    "level": 128.4,
+    "level": 0,
     "inflow": 10,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d065": {
     "rate": 0,
-    "level": 279.43,
-    "inflow": 13,
+    "level": 0,
+    "inflow": 25,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d066": {
-    "rate": 85.7,
-    "level": 316.92,
-    "inflow": 15.1,
+    "rate": 85.5,
+    "level": 316.87,
+    "inflow": 8.53,
     "outflow": 15.1,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d067": {
     "rate": null,
@@ -470,172 +470,172 @@
     "updatedAt": null
   },
   "d068": {
-    "rate": 45.6,
-    "level": 458.21,
-    "inflow": 5.13,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 39.6,
+    "level": 455.99,
+    "inflow": 10.98,
+    "outflow": 129.27,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d069": {
     "rate": 99.2,
-    "level": 426.82,
-    "inflow": 4.29,
-    "outflow": 6.26,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 426.81,
+    "inflow": 6.26,
+    "outflow": 6.28,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d070": {
-    "rate": 86.1,
-    "level": 117.63,
+    "rate": 85.9,
+    "level": 117.62,
     "inflow": 0.04,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d071": {
     "rate": 7.6,
-    "level": 158.87,
+    "level": 158.85,
     "inflow": 2.62,
     "outflow": 2.62,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d072": {
     "rate": 78.2,
     "level": 188.7,
-    "inflow": 3.71,
-    "outflow": 3.72,
-    "updatedAt": "2026/12/31 03:10"
+    "inflow": 2.47,
+    "outflow": 3.71,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d073": {
     "rate": 10.3,
-    "level": 314.2,
+    "level": 314.21,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d074": {
     "rate": 0,
-    "level": 197.12,
-    "inflow": 0.89,
-    "outflow": 0.89,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 197.11,
+    "inflow": 0.82,
+    "outflow": 0.82,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d075": {
-    "rate": 77,
-    "level": 118.22,
+    "rate": 77.2,
+    "level": 118.23,
     "inflow": 2.29,
     "outflow": 2.29,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d076": {
-    "rate": 94.1,
-    "level": 203.69,
-    "inflow": 11.95,
-    "outflow": 11.95,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 93.9,
+    "level": 203.65,
+    "inflow": 9.96,
+    "outflow": 11.91,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d077": {
     "rate": 40.9,
-    "level": 183.33,
+    "level": 183.34,
     "inflow": 6.99,
     "outflow": 6.98,
-    "updatedAt": "2026/12/30 18:10"
+    "updatedAt": "2026/12/31 00:10"
   },
   "d078": {
-    "rate": 12.7,
-    "level": 160.74,
-    "inflow": 25.76,
-    "outflow": 20.88,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 13.1,
+    "level": 160.81,
+    "inflow": 25.84,
+    "outflow": 20.98,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d079": {
-    "rate": 76.1,
-    "level": 210.8,
-    "inflow": 17.9,
+    "rate": 76.5,
+    "level": 210.86,
+    "inflow": 17.1,
     "outflow": 0,
-    "updatedAt": "2026/12/30 18:10"
+    "updatedAt": "2026/12/31 00:10"
   },
   "d080": {
     "rate": 90.9,
     "level": 155.77,
-    "inflow": 10.24,
-    "outflow": 9.86,
-    "updatedAt": "2026/12/30 18:10"
+    "inflow": 9.88,
+    "outflow": 9.87,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d081": {
     "rate": 0,
-    "level": 228.2,
-    "inflow": 6.15,
-    "outflow": 10.09,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 228.04,
+    "inflow": 5.35,
+    "outflow": 9.97,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d082": {
-    "rate": 98.2,
-    "level": 366.83,
-    "inflow": 7.57,
-    "outflow": 11.09,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 98,
+    "level": 366.76,
+    "inflow": 7.74,
+    "outflow": 11.19,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d083": {
     "rate": 0,
-    "level": 389.47,
-    "inflow": 47,
+    "level": 389.52,
+    "inflow": 1,
     "outflow": 7,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d084": {
     "rate": 0,
     "level": 291.65,
     "inflow": 1.03,
     "outflow": 1.03,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d085": {
     "rate": 0,
     "level": 152.53,
-    "inflow": 0.32,
+    "inflow": 0.29,
     "outflow": 0.29,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d086": {
-    "rate": 77.8,
-    "level": 675.42,
-    "inflow": 1.63,
-    "outflow": 0.35,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 77.9,
+    "level": 675.44,
+    "inflow": 1.94,
+    "outflow": 0.34,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d087": {
     "rate": 99,
-    "level": 887.58,
-    "inflow": 1.53,
+    "level": 887.57,
+    "inflow": 2.19,
     "outflow": 3.09,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d088": {
     "rate": 0,
     "level": 530.38,
     "inflow": 2.24,
     "outflow": 2.24,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d089": {
-    "rate": 11.7,
-    "level": 511.24,
-    "inflow": 1.36,
+    "rate": 11.8,
+    "level": 511.33,
+    "inflow": 1.26,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d090": {
     "rate": 0,
-    "level": 80.34,
-    "inflow": 1,
+    "level": 80.35,
+    "inflow": 2.5,
     "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d091": {
     "rate": 0,
-    "level": 36.21,
-    "inflow": 4.13,
-    "outflow": 4.23,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 36.2,
+    "inflow": 3.38,
+    "outflow": 4.33,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d092": {
     "rate": null,
@@ -646,59 +646,59 @@
   },
   "d093": {
     "rate": 0,
-    "level": 163.52,
-    "inflow": 31.49,
-    "outflow": 38.41,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 163.45,
+    "inflow": 10.41,
+    "outflow": 38.1,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d094": {
     "rate": 0,
-    "level": 122.63,
-    "inflow": 45.65,
-    "outflow": 31.98,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 122.69,
+    "inflow": 72.61,
+    "outflow": 31.89,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d095": {
-    "rate": 85,
-    "level": 181.02,
-    "inflow": 8.8,
-    "outflow": 4.75,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 85.2,
+    "level": 181.07,
+    "inflow": 4.77,
+    "outflow": 4.77,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d096": {
-    "rate": 87.3,
-    "level": 243.8,
-    "inflow": 22.97,
-    "outflow": 19.6,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 88.4,
+    "level": 243.91,
+    "inflow": 22.74,
+    "outflow": 19.9,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d097": {
     "rate": 0,
-    "level": 181.79,
-    "inflow": 7.8,
-    "outflow": 7.79,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 181.78,
+    "inflow": 7.76,
+    "outflow": 7.74,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d098": {
-    "rate": 78.6,
-    "level": 554.77,
-    "inflow": 20.83,
+    "rate": 78.8,
+    "level": 554.82,
+    "inflow": 12.5,
     "outflow": 0.01,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d099": {
     "rate": 0,
-    "level": 1053.13,
+    "level": 1053.11,
     "inflow": 2.3,
     "outflow": 0.11,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d100": {
     "rate": 0,
     "level": 793.7,
     "inflow": 1.2,
-    "outflow": 1.28,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 1.24,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d101": {
     "rate": null,
@@ -715,46 +715,46 @@
     "updatedAt": null
   },
   "d103": {
-    "rate": 24.1,
-    "level": 805.54,
-    "inflow": 15.71,
-    "outflow": 12.57,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 24.3,
+    "level": 805.57,
+    "inflow": 14.93,
+    "outflow": 12.54,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d104": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d105": {
     "rate": 0,
-    "level": 409.43,
-    "inflow": 2.36,
+    "level": 409.45,
+    "inflow": 2.34,
     "outflow": 1.31,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d106": {
-    "rate": 78,
-    "level": 404.23,
-    "inflow": 11.96,
+    "rate": 78.3,
+    "level": 404.31,
+    "inflow": 8.54,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d107": {
     "rate": 100,
     "level": 270.7,
     "inflow": 0.86,
     "outflow": 0.9,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d108": {
     "rate": 86.1,
-    "level": 466.55,
+    "level": 466.56,
     "inflow": 4.52,
     "outflow": 4.52,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d109": {
     "rate": null,
@@ -765,10 +765,10 @@
   },
   "d110": {
     "rate": 0,
-    "level": 260.19,
-    "inflow": 4.2,
+    "level": 260.09,
+    "inflow": 5.85,
     "outflow": 0.52,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d111": {
     "rate": null,
@@ -779,59 +779,59 @@
   },
   "d112": {
     "rate": 0,
-    "level": 388.01,
-    "inflow": 1.83,
-    "outflow": 1.83,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 387.99,
+    "inflow": 1.77,
+    "outflow": 1.77,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d113": {
     "rate": 0,
     "level": 221.79,
     "inflow": 0.35,
     "outflow": 0.35,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d114": {
     "rate": 0,
-    "level": 197.55,
-    "inflow": 11.7,
+    "level": 197.47,
+    "inflow": 16.7,
     "outflow": 21.6,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d115": {
-    "rate": 45.2,
-    "level": 374.99,
-    "inflow": 2.33,
+    "rate": 44.9,
+    "level": 374.92,
+    "inflow": 2.72,
     "outflow": 4.02,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d116": {
     "rate": 0,
     "level": 108.14,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d117": {
     "rate": 100,
     "level": 245.96,
-    "inflow": 6.95,
-    "outflow": 6.95,
-    "updatedAt": "2026/12/31 03:10"
+    "inflow": 6.96,
+    "outflow": 6.98,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d118": {
     "rate": 0,
-    "level": 106.31,
-    "inflow": 35.43,
-    "outflow": 43.28,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 106.28,
+    "inflow": 39.68,
+    "outflow": 43.17,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d119": {
-    "rate": 32.3,
-    "level": 243.55,
-    "inflow": 11.73,
-    "outflow": 2,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 32.8,
+    "level": 243.65,
+    "inflow": 11.55,
+    "outflow": 22.5,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d120": {
     "rate": null,
@@ -841,18 +841,18 @@
     "updatedAt": null
   },
   "d121": {
-    "rate": 48,
-    "level": 172.9,
-    "inflow": 3.1,
+    "rate": 47.8,
+    "level": 172.85,
+    "inflow": 1.8,
     "outflow": 3.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d122": {
     "rate": 96.9,
     "level": 258.02,
     "inflow": 1.1,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 02:40"
+    "outflow": 0.81,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d123": {
     "rate": null,
@@ -862,46 +862,46 @@
     "updatedAt": null
   },
   "d124": {
-    "rate": 91.4,
-    "level": 84.79,
-    "inflow": 20.91,
-    "outflow": 33.24,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 90.5,
+    "level": 84.65,
+    "inflow": 16.37,
+    "outflow": 33.2,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d125": {
     "rate": 97.7,
-    "level": 203.5,
-    "inflow": 25.79,
-    "outflow": 25.69,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 203.51,
+    "inflow": 29.29,
+    "outflow": 29.32,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d126": {
-    "rate": 73.4,
-    "level": 191.48,
-    "inflow": 13.8,
-    "outflow": 14.07,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 73.5,
+    "level": 191.5,
+    "inflow": 15.71,
+    "outflow": 13.33,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d127": {
-    "rate": 96,
-    "level": 119.45,
+    "rate": 95.9,
+    "level": 119.44,
     "inflow": 1.5,
     "outflow": 1.5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d128": {
-    "rate": 48,
-    "level": 207.28,
-    "inflow": 1.22,
+    "rate": 48.1,
+    "level": 207.32,
+    "inflow": 1.26,
     "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d129": {
-    "rate": 98.8,
-    "level": 292.08,
-    "inflow": 6.61,
-    "outflow": 2.95,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 98.9,
+    "level": 292.11,
+    "inflow": 6.11,
+    "outflow": 2.44,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d130": {
     "rate": null,
@@ -911,116 +911,116 @@
     "updatedAt": null
   },
   "d131": {
-    "rate": 99,
-    "level": 272.96,
-    "inflow": 4.18,
+    "rate": 99.2,
+    "level": 273.02,
+    "inflow": 4.24,
     "outflow": 1.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d132": {
-    "rate": 19,
-    "level": 160.29,
-    "inflow": 13.92,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 18.9,
+    "level": 160.26,
+    "inflow": 12.41,
+    "outflow": 39.91,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d133": {
     "rate": 100,
     "level": 245.23,
     "inflow": 1.44,
     "outflow": 1.44,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d134": {
     "rate": 94.4,
     "level": 161.22,
     "inflow": 1.65,
-    "outflow": 1.34,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 1.37,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d135": {
     "rate": 0,
     "level": 472.36,
     "inflow": 10.29,
     "outflow": 10.29,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d136": {
     "rate": 0,
-    "level": 190.53,
-    "inflow": 12.59,
-    "outflow": 26.94,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 190.33,
+    "inflow": 0,
+    "outflow": 1.44,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d137": {
     "rate": 100,
-    "level": 37.36,
-    "inflow": 0.47,
-    "outflow": 0.35,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 37.39,
+    "inflow": 0.43,
+    "outflow": 0.38,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d138": {
     "rate": 99.9,
-    "level": 83.49,
-    "inflow": 2.36,
-    "outflow": 2.36,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 83.48,
+    "inflow": 0,
+    "outflow": 2.33,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d139": {
-    "rate": 97.8,
-    "level": 27.5,
-    "inflow": 6.31,
-    "outflow": 0.29,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 97.7,
+    "level": 27.49,
+    "inflow": 1.71,
+    "outflow": 0.25,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d140": {
-    "rate": 87.6,
-    "level": 63.37,
-    "inflow": 0.46,
-    "outflow": 0.46,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 87.7,
+    "level": 63.38,
+    "inflow": 0.45,
+    "outflow": 0.45,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d141": {
-    "rate": 80.6,
-    "level": 225.8,
-    "inflow": 5.33,
-    "outflow": 33.44,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 80.7,
+    "level": 225.84,
+    "inflow": 11.28,
+    "outflow": 0.74,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d142": {
     "rate": 99,
     "level": 1122.09,
     "inflow": 2.69,
     "outflow": 2.69,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d143": {
-    "rate": 66.3,
-    "level": 201.35,
-    "inflow": 10.58,
+    "rate": 67.2,
+    "level": 201.52,
+    "inflow": 11.54,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d144": {
-    "rate": 96.7,
-    "level": 283.5,
-    "inflow": 1.47,
+    "rate": 96.6,
+    "level": 283.48,
+    "inflow": 1.51,
     "outflow": 2.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d146": {
     "rate": 96.6,
     "level": 295.04,
-    "inflow": 3.46,
+    "inflow": 3.42,
     "outflow": 3.38,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d147": {
     "rate": 94.3,
-    "level": 275.78,
-    "inflow": 2.41,
+    "level": 275.77,
+    "inflow": 2.22,
     "outflow": 2.53,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d148": {
     "rate": null,
@@ -1030,11 +1030,11 @@
     "updatedAt": null
   },
   "d149": {
-    "rate": 99.4,
-    "level": 370.92,
-    "inflow": 1.36,
-    "outflow": 2.29,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 98.9,
+    "level": 370.85,
+    "inflow": 1.38,
+    "outflow": 2.2,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d150": {
     "rate": null,
@@ -1080,10 +1080,10 @@
   },
   "d156": {
     "rate": 0,
-    "level": 522.8,
-    "inflow": 3.73,
-    "outflow": 9.42,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 522.72,
+    "inflow": 3.75,
+    "outflow": 9.43,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d157": {
     "rate": null,
@@ -1094,17 +1094,17 @@
   },
   "d158": {
     "rate": 0,
-    "level": 233.7,
-    "inflow": 1.05,
-    "outflow": 15.52,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 233.77,
+    "inflow": 2.77,
+    "outflow": 0.96,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d159": {
     "rate": 0,
-    "level": 692.7,
+    "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d160": {
     "rate": null,
@@ -1122,87 +1122,87 @@
   },
   "d901": {
     "rate": 0,
-    "level": 504.21,
-    "inflow": 20.02,
-    "outflow": 20.02,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 504.15,
+    "inflow": -8.43,
+    "outflow": 20,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d902": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d903": {
     "rate": 0,
-    "level": 961.57,
-    "inflow": 3.8,
-    "outflow": 9.1,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 961.2,
+    "inflow": 4.6,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d904": {
     "rate": 0,
-    "level": 554.76,
-    "inflow": 5.9,
-    "outflow": 47.6,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 554.71,
+    "inflow": 8.3,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d905": {
     "rate": 0,
     "level": 59.43,
-    "inflow": 2.31,
+    "inflow": 2.4,
     "outflow": 2.4,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d906": {
     "rate": 0,
-    "level": 312.39,
-    "inflow": 209,
-    "outflow": 169,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 313.04,
+    "inflow": 109,
+    "outflow": 60,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d907": {
     "rate": 0,
-    "level": 280.05,
-    "inflow": 165,
-    "outflow": 170,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 279.97,
+    "inflow": 69,
+    "outflow": 47,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d908": {
     "rate": 0,
-    "level": 214.17,
-    "inflow": 175,
-    "outflow": 210,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 214.11,
+    "inflow": 72,
+    "outflow": 61,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d909": {
     "rate": 0,
-    "level": 188.31,
-    "inflow": 214,
-    "outflow": 216,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 188.33,
+    "inflow": 72,
+    "outflow": 84,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d910": {
     "rate": 0,
-    "level": 161.02,
-    "inflow": 392,
-    "outflow": 363,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 161.2,
+    "inflow": 259,
+    "outflow": 227,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d911": {
     "rate": 0,
-    "level": 139.74,
-    "inflow": 369,
-    "outflow": 368,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 139.82,
+    "inflow": 268,
+    "outflow": 241,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d912": {
     "rate": 0,
-    "level": 124.61,
-    "inflow": 366,
-    "outflow": 357,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 124.96,
+    "inflow": 277,
+    "outflow": 254,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d913": {
     "rate": null,
@@ -1297,17 +1297,17 @@
   },
   "d926": {
     "rate": 0,
-    "level": 106.25,
-    "inflow": 155,
-    "outflow": 155,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 106.28,
+    "inflow": 170,
+    "outflow": 160,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d927": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d928": {
     "rate": null,
@@ -1318,24 +1318,24 @@
   },
   "d929": {
     "rate": 0,
-    "level": 303.98,
-    "inflow": 37,
+    "level": 0,
+    "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d930": {
     "rate": 0,
-    "level": 188.39,
-    "inflow": -11,
+    "level": 0,
+    "inflow": 6,
     "outflow": 23,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d931": {
     "rate": 0,
-    "level": 101.37,
+    "level": 0,
     "inflow": 35,
     "outflow": 35,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d932": {
     "rate": null,
@@ -1367,10 +1367,10 @@
   },
   "d936": {
     "rate": 0,
-    "level": 236.35,
+    "level": 237.21,
     "inflow": 1.7,
     "outflow": 2.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d937": {
     "rate": null,
@@ -1395,836 +1395,836 @@
   },
   "d940": {
     "rate": 0,
-    "level": 122.24,
-    "inflow": 3.68,
-    "outflow": 22.23,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 122.23,
+    "inflow": 2.37,
+    "outflow": 0.6,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d941": {
     "rate": 0,
-    "level": 79.16,
-    "inflow": 3.06,
+    "level": 79.08,
+    "inflow": 3.55,
     "outflow": 0.39,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d942": {
     "rate": 0,
-    "level": 357.48,
-    "inflow": 2.14,
+    "level": 357.82,
+    "inflow": 2.3,
     "outflow": 0.15,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d945": {
-    "rate": 86.5,
-    "level": 248.02,
-    "inflow": 1.78,
-    "outflow": 1.3,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": null,
+    "level": null,
+    "inflow": null,
+    "outflow": null,
+    "updatedAt": null
   },
   "d946": {
-    "rate": 87.6,
-    "level": 204.51,
-    "inflow": 5.73,
-    "outflow": 7.12,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 87.4,
+    "level": 204.45,
+    "inflow": 5.35,
+    "outflow": 7.03,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d947": {
     "rate": 0,
-    "level": 679.02,
+    "level": 679.04,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d948": {
-    "rate": 93.7,
-    "level": 134.83,
-    "inflow": 1.74,
-    "outflow": 3.39,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 94.3,
+    "level": 134.84,
+    "inflow": 4.41,
+    "outflow": 3.02,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d949": {
     "rate": 0,
-    "level": 60.72,
-    "inflow": 0.21,
-    "outflow": 0.2,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 60.71,
+    "inflow": 0.04,
+    "outflow": 0.04,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d950": {
     "rate": 0,
-    "level": 159.5,
-    "inflow": 0.18,
+    "level": 159.55,
+    "inflow": 0.17,
     "outflow": 0.01,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d951": {
     "rate": 0,
     "level": 238.03,
     "inflow": 0.49,
-    "outflow": 0.51,
-    "updatedAt": "2026/12/31 02:50"
+    "outflow": 0.49,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d952": {
-    "rate": 85.8,
-    "level": 159.1,
-    "inflow": 2.38,
+    "rate": 85.3,
+    "level": 159.01,
+    "inflow": 4.51,
     "outflow": 7.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d953": {
     "rate": 0,
-    "level": 273.17,
-    "inflow": 3.2,
-    "outflow": 3.51,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 273.13,
+    "inflow": 3.17,
+    "outflow": 3.48,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d954": {
     "rate": 0,
-    "level": 31.23,
-    "inflow": 0.61,
+    "level": 31.24,
+    "inflow": 0.58,
     "outflow": 0.39,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d955": {
-    "rate": 104.8,
-    "level": 271.58,
-    "inflow": 0.34,
-    "outflow": 0.34,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 102.4,
+    "level": 271.57,
+    "inflow": 0.31,
+    "outflow": 0.31,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d956": {
-    "rate": 91.3,
-    "level": 119.5,
-    "inflow": 39.55,
-    "outflow": 25.66,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 89.8,
+    "level": 119.23,
+    "inflow": 4.61,
+    "outflow": 25.69,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d957": {
     "rate": 0,
-    "level": 1210.75,
-    "inflow": 1.64,
-    "outflow": 2.62,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 1210.73,
+    "inflow": 1.62,
+    "outflow": 2.59,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d958": {
-    "rate": 67.6,
-    "level": 183.12,
-    "inflow": 11.08,
-    "outflow": 8.5,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 68,
+    "level": 183.22,
+    "inflow": 10.8,
+    "outflow": 17.89,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d959": {
-    "rate": 103.3,
-    "level": 88.33,
+    "rate": 103.2,
+    "level": 88.32,
     "inflow": 0.76,
-    "outflow": 0.87,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.91,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d960": {
-    "rate": 109.2,
-    "level": 121.11,
-    "inflow": 1.32,
-    "outflow": 1.33,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 108.9,
+    "level": 121.09,
+    "inflow": 0.38,
+    "outflow": 1.27,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d961": {
-    "rate": 90.1,
-    "level": 142.01,
-    "inflow": 0.49,
-    "outflow": 0.49,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 89.8,
+    "level": 142,
+    "inflow": 0.48,
+    "outflow": 0.48,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d962": {
     "rate": 107.6,
-    "level": 124.22,
-    "inflow": 0.78,
-    "outflow": 0.78,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 124.21,
+    "inflow": 0.76,
+    "outflow": 0.76,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d963": {
-    "rate": 135.1,
-    "level": 160.59,
-    "inflow": 1,
-    "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 132.4,
+    "level": 160.58,
+    "inflow": 0.95,
+    "outflow": 0.95,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d964": {
     "rate": 0,
     "level": 242.63,
     "inflow": 1.01,
     "outflow": 0.71,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d965": {
     "rate": 0,
     "level": 235.51,
     "inflow": 1.67,
     "outflow": 1.01,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d966": {
-    "rate": 87.8,
-    "level": 456.71,
-    "inflow": 3.82,
-    "outflow": 7.73,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 87.3,
+    "level": 456.6,
+    "inflow": 2.47,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d967": {
     "rate": 99.9,
     "level": 213.49,
     "inflow": 2.85,
-    "outflow": 2.69,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 2.68,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d968": {
-    "rate": 105.5,
-    "level": 292.58,
-    "inflow": 8.13,
-    "outflow": 8.13,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 105.3,
+    "level": 292.56,
+    "inflow": 7.72,
+    "outflow": 7.72,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d969": {
     "rate": 0,
-    "level": 384.01,
-    "inflow": 3.62,
-    "outflow": 4.1,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 383.99,
+    "inflow": 2.55,
+    "outflow": 1.95,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d970": {
-    "rate": 77.6,
-    "level": 172.99,
-    "inflow": 0.74,
+    "rate": 77.5,
+    "level": 172.98,
+    "inflow": 0.81,
     "outflow": 1.17,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d971": {
     "rate": 0,
-    "level": 185.8,
-    "inflow": 24.57,
-    "outflow": 24.57,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 185.81,
+    "inflow": 24.7,
+    "outflow": 24.58,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d972": {
     "rate": 0,
-    "level": 169.77,
-    "inflow": 1.88,
-    "outflow": 1.88,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 169.82,
+    "inflow": 2.21,
+    "outflow": 2.24,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d973": {
     "rate": 0,
-    "level": 58.17,
-    "inflow": 27.44,
-    "outflow": 27.44,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 58.18,
+    "inflow": 27.45,
+    "outflow": 27.45,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d974": {
     "rate": 100,
-    "level": 95.41,
+    "level": 95.42,
     "inflow": 0.61,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d975": {
     "rate": 100,
     "level": 88.66,
     "inflow": 0.29,
     "outflow": 0.27,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d976": {
     "rate": 43,
-    "level": 149.71,
-    "inflow": 2.98,
+    "level": 149.7,
+    "inflow": 2.63,
     "outflow": 0.69,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d977": {
     "rate": 100.8,
     "level": 238.07,
     "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d978": {
     "rate": 100,
     "level": 64.12,
     "inflow": 0.07,
     "outflow": 0.06,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d979": {
     "rate": 76.1,
-    "level": 332.97,
-    "inflow": 4.55,
-    "outflow": 4.61,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 332.98,
+    "inflow": 4.76,
+    "outflow": 5.51,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d980": {
-    "rate": 101.2,
-    "level": 437.84,
-    "inflow": 2.24,
-    "outflow": 2.25,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 101.5,
+    "level": 437.85,
+    "inflow": 2.25,
+    "outflow": 2.64,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d981": {
     "rate": 0,
-    "level": 350.57,
-    "inflow": 3.44,
-    "outflow": 3.44,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 350.59,
+    "inflow": 3.64,
+    "outflow": 3.64,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d982": {
     "rate": 0,
-    "level": 249.63,
-    "inflow": 11.31,
-    "outflow": 12.88,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 249.4,
+    "inflow": 12.08,
+    "outflow": 12.01,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d983": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d984": {
     "rate": 0,
     "level": 248.13,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d985": {
     "rate": 0,
-    "level": 86.09,
-    "inflow": 12.44,
-    "outflow": 12.44,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 86.07,
+    "inflow": 13.65,
+    "outflow": 13.32,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d986": {
     "rate": 100,
-    "level": 153.83,
+    "level": 153.84,
     "inflow": 0.53,
-    "outflow": 0.45,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.5,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d987": {
     "rate": 100,
     "level": 128.07,
     "inflow": 0.06,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d988": {
     "rate": 0,
     "level": 0,
     "inflow": 0.05,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d989": {
     "rate": 100,
     "level": 68.48,
     "inflow": 0.18,
     "outflow": 0.18,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d990": {
     "rate": 98.7,
     "level": 50.89,
     "inflow": 0.44,
     "outflow": 0.49,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d991": {
-    "rate": 95,
-    "level": 75.2,
-    "inflow": 1.12,
-    "outflow": 1.7,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 95.1,
+    "level": 75.21,
+    "inflow": 1.11,
+    "outflow": 0.73,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d992": {
-    "rate": 41.7,
-    "level": 217.83,
-    "inflow": 1.56,
-    "outflow": 2.13,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 40.4,
+    "level": 217.61,
+    "inflow": 1.6,
+    "outflow": 2.12,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d993": {
     "rate": 0,
     "level": 842.15,
     "inflow": 1.05,
     "outflow": 0.52,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d994": {
-    "rate": 92.2,
-    "level": 108.35,
+    "rate": 91.9,
+    "level": 108.29,
     "inflow": 0.41,
     "outflow": 3.99,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d995": {
     "rate": 0,
-    "level": 124.87,
+    "level": 124.62,
     "inflow": 0.62,
     "outflow": 1.19,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d996": {
     "rate": 0,
-    "level": 287.2,
-    "inflow": 6.96,
-    "outflow": 2,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 287.27,
+    "inflow": 5.83,
+    "outflow": 7.42,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d997": {
     "rate": 0,
     "level": 445.2,
-    "inflow": 3.46,
+    "inflow": 4,
     "outflow": 4,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d998": {
-    "rate": 94.8,
-    "level": 168.69,
-    "inflow": 7.77,
-    "outflow": 6.84,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 94.9,
+    "level": 168.71,
+    "inflow": 7.51,
+    "outflow": 8.08,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d999": {
     "rate": 0,
     "level": 144.12,
     "inflow": 0.19,
     "outflow": 0.33,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1000": {
     "rate": 0,
-    "level": 122.2,
-    "inflow": 16.01,
-    "outflow": 25.86,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 122.03,
+    "inflow": 19.95,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1001": {
     "rate": 0,
-    "level": 82.03,
-    "inflow": 31.45,
-    "outflow": 25.13,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 82.07,
+    "inflow": 4.33,
+    "outflow": 25.21,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1002": {
     "rate": 0,
-    "level": 95.31,
-    "inflow": 1.66,
-    "outflow": 1.03,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 95.36,
+    "inflow": 1.62,
+    "outflow": 1.04,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1003": {
     "rate": 0,
     "level": 157.56,
     "inflow": 5.85,
     "outflow": 5.85,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1004": {
     "rate": 100,
-    "level": 59.54,
-    "inflow": 1.53,
-    "outflow": 1.62,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 59.52,
+    "inflow": 1.47,
+    "outflow": 1.56,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1005": {
     "rate": 0,
-    "level": 269.64,
+    "level": 269.62,
     "inflow": 5,
     "outflow": 5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1006": {
     "rate": 0,
-    "level": 115.38,
-    "inflow": 6,
-    "outflow": 6,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 115.35,
+    "inflow": 5.4,
+    "outflow": 5.4,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1007": {
     "rate": 0,
     "level": 138.27,
-    "inflow": 2.46,
-    "outflow": 2.46,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 2.45,
+    "outflow": 2.45,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1008": {
     "rate": 0,
     "level": 99.45,
-    "inflow": 0.6,
+    "inflow": 0.57,
     "outflow": 0.58,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1009": {
     "rate": 0,
-    "level": 36.76,
-    "inflow": 4.44,
-    "outflow": 4.38,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 36.75,
+    "inflow": 4.33,
+    "outflow": 4.32,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1010": {
     "rate": 0,
     "level": 254.48,
     "inflow": 1.98,
     "outflow": 1.98,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1011": {
     "rate": 0,
     "level": 85.24,
     "inflow": 0.23,
     "outflow": 0.23,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1012": {
     "rate": 0,
-    "level": 127.29,
-    "inflow": 2.44,
-    "outflow": 2.45,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 127.28,
+    "inflow": 2.39,
+    "outflow": 2.39,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1013": {
     "rate": 0,
     "level": 25.82,
     "inflow": 0.18,
     "outflow": 0.18,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1014": {
     "rate": 0,
-    "level": 182.33,
+    "level": 182.37,
     "inflow": 4.72,
-    "outflow": 4.14,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 4.13,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1015": {
     "rate": 0,
     "level": 191.37,
     "inflow": 1.51,
-    "outflow": 1.48,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 1.49,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1016": {
     "rate": 0,
-    "level": 117.99,
-    "inflow": 9.37,
-    "outflow": 9.36,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 117.98,
+    "inflow": 9.45,
+    "outflow": 9.44,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1017": {
-    "rate": 85,
-    "level": 201.98,
-    "inflow": 3.29,
+    "rate": 85.1,
+    "level": 202.01,
+    "inflow": 3.21,
     "outflow": 0.99,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1018": {
     "rate": 0,
-    "level": 49.22,
-    "inflow": 312,
-    "outflow": 326,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 49.09,
+    "inflow": 259,
+    "outflow": 260,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1019": {
     "rate": 0,
-    "level": 104.85,
-    "inflow": 252,
-    "outflow": 260,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 104.82,
+    "inflow": 240,
+    "outflow": 243,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1020": {
     "rate": 0,
-    "level": 77.54,
-    "inflow": 275,
-    "outflow": 296,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 77.58,
+    "inflow": 262,
+    "outflow": 261,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1021": {
     "rate": 0,
-    "level": 762.89,
+    "level": 761.73,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1022": {
     "rate": 0,
-    "level": 729.97,
-    "inflow": 0.6,
+    "level": 729.94,
+    "inflow": 1,
     "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1023": {
     "rate": 0,
     "level": 38.4,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1024": {
     "rate": 0,
-    "level": 314.36,
+    "level": 314.34,
     "inflow": 0.14,
     "outflow": 0.18,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1025": {
     "rate": 100,
-    "level": 150.12,
-    "inflow": 2.21,
-    "outflow": 1.96,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 150.11,
+    "inflow": 1.83,
+    "outflow": 1.83,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1026": {
     "rate": 0,
-    "level": 673.73,
-    "inflow": 2.63,
+    "level": 673.76,
+    "inflow": 3.21,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1027": {
     "rate": 0,
     "level": 248.88,
-    "inflow": 24.52,
-    "outflow": 24.52,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 27.83,
+    "outflow": 27.83,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1028": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1029": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1030": {
-    "rate": 26.3,
-    "level": 872.99,
+    "rate": 26.2,
+    "level": 872.98,
     "inflow": 0.39,
-    "outflow": 0.39,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.38,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1031": {
     "rate": 0,
     "level": 827.13,
-    "inflow": 0.31,
-    "outflow": 0.31,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 0.32,
+    "outflow": 0.32,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1032": {
     "rate": 0,
     "level": 0.92,
-    "inflow": 18.08,
-    "outflow": 18.08,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 16.86,
+    "outflow": 16.86,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1033": {
     "rate": 0,
-    "level": 667.51,
-    "inflow": 0.88,
-    "outflow": 0.88,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 667.53,
+    "inflow": 0.97,
+    "outflow": 0.97,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1034": {
     "rate": 0,
     "level": 308.44,
     "inflow": 0.37,
     "outflow": 0.37,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1035": {
     "rate": 0,
     "level": 306.36,
     "inflow": 0.09,
     "outflow": 0.09,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1036": {
     "rate": 0,
     "level": 189.78,
-    "inflow": 0.04,
+    "inflow": 0.1,
     "outflow": 0.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1037": {
     "rate": 0,
-    "level": 841.13,
+    "level": 841.14,
     "inflow": 0.25,
     "outflow": 0.25,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1038": {
     "rate": 0,
-    "level": 498.96,
+    "level": 498.97,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1039": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1040": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1041": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1042": {
     "rate": 83.9,
     "level": 895.83,
-    "inflow": 14.19,
-    "outflow": 14.07,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 13.91,
+    "outflow": 14.03,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1043": {
     "rate": 0,
     "level": 1053.55,
-    "inflow": 2.72,
+    "inflow": 3.45,
     "outflow": 2.72,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1044": {
     "rate": 0,
     "level": 629.13,
     "inflow": 0.15,
     "outflow": 0.17,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1045": {
     "rate": 0,
-    "level": 207.2,
-    "inflow": 13.9,
-    "outflow": 13.9,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 207.17,
+    "inflow": 12.5,
+    "outflow": 15.1,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1046": {
     "rate": 0,
     "level": 803.74,
     "inflow": 1.95,
     "outflow": 1.95,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1047": {
     "rate": 0,
     "level": 1122.74,
     "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1048": {
     "rate": 0,
-    "level": 751.42,
-    "inflow": 23.1,
-    "outflow": 1.7,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 751.43,
+    "inflow": 11.9,
+    "outflow": 33.3,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1049": {
     "rate": 0,
-    "level": 349.74,
-    "inflow": 7,
+    "level": 349.82,
+    "inflow": 4,
     "outflow": 2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1050": {
     "rate": 0,
     "level": 309.71,
-    "inflow": 7.22,
-    "outflow": 1.9,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 6.83,
+    "outflow": 1.89,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1051": {
     "rate": 0,
-    "level": 164.12,
+    "level": 164.14,
     "inflow": 2.23,
-    "outflow": 2.16,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 2.23,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1052": {
     "rate": 0,
-    "level": 211.94,
+    "level": 211.93,
     "inflow": 0.68,
     "outflow": 0.68,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1053": {
     "rate": 12.2,
-    "level": 981.16,
-    "inflow": 0.56,
-    "outflow": 0.56,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 981.15,
+    "inflow": 0.53,
+    "outflow": 0.53,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1054": {
     "rate": 0,
     "level": 1055,
     "inflow": 0.08,
     "outflow": 0.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1055": {
-    "rate": 30.2,
-    "level": 72.05,
-    "inflow": 0.06,
+    "rate": 30.1,
+    "level": 72.04,
+    "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1056": {
     "rate": 0,
     "level": 140.81,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1057": {
     "rate": 100,
     "level": 103.5,
     "inflow": 0.25,
     "outflow": 0.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1058": {
-    "rate": 96.9,
-    "level": 81.18,
-    "inflow": 0.05,
-    "outflow": 0.08,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 97.1,
+    "level": 81.2,
+    "inflow": 0.28,
+    "outflow": 0.09,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1059": {
     "rate": 0,
-    "level": 64.17,
-    "inflow": 136,
-    "outflow": 135.5,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 64.02,
+    "inflow": 106,
+    "outflow": 127.5,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1060": {
-    "rate": 80.4,
-    "level": 798.02,
-    "inflow": 0.43,
-    "outflow": 0.6,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 79.6,
+    "level": 798.01,
+    "inflow": 0.18,
+    "outflow": 0.2,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1061": {
     "rate": null,
@@ -2245,21 +2245,21 @@
     "level": 352.05,
     "inflow": 0.26,
     "outflow": 0.28,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1064": {
     "rate": 85,
     "level": 30.95,
     "inflow": 3.47,
-    "outflow": 2.88,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 3.27,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1065": {
     "rate": 48.6,
     "level": 182.1,
-    "inflow": 1.79,
-    "outflow": 0.17,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 0.14,
+    "outflow": 0.27,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1066": {
     "rate": null,
@@ -2273,217 +2273,217 @@
     "level": 99.32,
     "inflow": 0.05,
     "outflow": 0.02,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1068": {
     "rate": 99.6,
     "level": 136.96,
-    "inflow": 0.21,
+    "inflow": 0.17,
     "outflow": 0.17,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1069": {
-    "rate": 83,
-    "level": 127.3,
+    "rate": 83.1,
+    "level": 127.31,
     "inflow": 0.03,
     "outflow": 0.03,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1070": {
-    "rate": 81.1,
-    "level": 144.55,
-    "inflow": 0.18,
-    "outflow": 0.15,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 81.2,
+    "level": 144.56,
+    "inflow": 0.16,
+    "outflow": 0.18,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1071": {
     "rate": 96.3,
     "level": 61.95,
     "inflow": 0.11,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1072": {
     "rate": 0,
     "level": 903.19,
-    "inflow": 1.93,
-    "outflow": 1.92,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 1.91,
+    "outflow": 1.91,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1073": {
     "rate": 0,
     "level": 846.76,
-    "inflow": 1.22,
-    "outflow": 1.42,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 1.4,
+    "outflow": 1.39,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1074": {
-    "rate": 64.4,
-    "level": 606.88,
-    "inflow": 2.83,
+    "rate": 63.9,
+    "level": 606.78,
+    "inflow": 2.89,
     "outflow": 8.4,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1075": {
     "rate": 0,
-    "level": 35.96,
-    "inflow": 0.2,
-    "outflow": 0.21,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 35.95,
+    "inflow": 0.19,
+    "outflow": 0.19,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1076": {
     "rate": 0,
-    "level": 58.48,
-    "inflow": 0.84,
-    "outflow": 0.8,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 58.49,
+    "inflow": 0.86,
+    "outflow": 0.82,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1077": {
     "rate": 0,
-    "level": 896.98,
-    "inflow": 1.03,
-    "outflow": 1.03,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 896.99,
+    "inflow": 1.07,
+    "outflow": 1.07,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1078": {
     "rate": 0,
     "level": 62.6,
     "inflow": 0.25,
     "outflow": 0.24,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1079": {
     "rate": 0,
-    "level": 391.54,
-    "inflow": 1.78,
+    "level": 391.86,
+    "inflow": 1.41,
     "outflow": 0.13,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1080": {
     "rate": 0,
-    "level": 320.57,
-    "inflow": 8.33,
-    "outflow": 9.06,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 320.56,
+    "inflow": 7.78,
+    "outflow": 9,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1081": {
     "rate": 0,
-    "level": 876.21,
-    "inflow": 24.04,
-    "outflow": 30.46,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 876.08,
+    "inflow": 15.83,
+    "outflow": 30.41,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1082": {
     "rate": 0,
-    "level": 110.7,
-    "inflow": 1,
-    "outflow": 15.9,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 110.57,
+    "inflow": 40,
+    "outflow": 16,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1083": {
     "rate": 0,
-    "level": 70.76,
-    "inflow": 17.48,
-    "outflow": 17.49,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 70.77,
+    "inflow": 17.52,
+    "outflow": 17.54,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1084": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1085": {
     "rate": 34.5,
     "level": 619.2,
-    "inflow": 0.3,
+    "inflow": 0.31,
     "outflow": 0.31,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1086": {
-    "rate": 46,
-    "level": 147.22,
+    "rate": 67,
+    "level": 149.6,
     "inflow": 0,
-    "outflow": 9.87,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 9.78,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1087": {
     "rate": 100,
     "level": 109.51,
-    "inflow": 0.17,
+    "inflow": 0.15,
     "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1088": {
-    "rate": 84.2,
-    "level": 64.94,
+    "rate": 84.3,
+    "level": 64.95,
     "inflow": 0.02,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1089": {
     "rate": 100.8,
     "level": 70.05,
-    "inflow": 0.28,
+    "inflow": 0.24,
     "outflow": 0.25,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1090": {
-    "rate": 82.6,
-    "level": 162.29,
+    "rate": 82.7,
+    "level": 162.3,
     "inflow": 0.05,
     "outflow": 0.02,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1091": {
     "rate": 0,
-    "level": 132.7,
+    "level": 132.69,
     "inflow": 0.3,
-    "outflow": 0.8,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.7,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1092": {
     "rate": 0,
     "level": 292.02,
     "inflow": 1.1,
     "outflow": 1.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1093": {
     "rate": 0,
-    "level": 384.24,
-    "inflow": 0.98,
+    "level": 384.27,
+    "inflow": 0.96,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1094": {
     "rate": 0,
     "level": 278.87,
     "inflow": 0.7,
-    "outflow": 0.7,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.6,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1095": {
     "rate": 0,
     "level": 156,
     "inflow": 0.24,
     "outflow": 0.24,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1096": {
     "rate": 0,
-    "level": 263.75,
+    "level": 263.77,
     "inflow": 3.8,
     "outflow": 3,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1097": {
     "rate": 0,
     "level": 238.03,
     "inflow": 0.2,
     "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1098": {
     "rate": null,
@@ -2494,164 +2494,164 @@
   },
   "d1099": {
     "rate": 0,
-    "level": 670.36,
-    "inflow": 0.11,
-    "outflow": 0.12,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 670.37,
+    "inflow": 0.12,
+    "outflow": 0.13,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1100": {
     "rate": 0,
-    "level": 204.72,
-    "inflow": 10.39,
-    "outflow": 10.43,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 204.8,
+    "inflow": 11.42,
+    "outflow": 11.45,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1101": {
     "rate": 0,
-    "level": 461.17,
-    "inflow": 8.56,
-    "outflow": 8.56,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 461.18,
+    "inflow": 9.63,
+    "outflow": 9.63,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1102": {
     "rate": 0,
-    "level": 105.52,
-    "inflow": 2.04,
-    "outflow": 2.04,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 105.53,
+    "inflow": 2.14,
+    "outflow": 2.14,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1103": {
     "rate": 101.5,
     "level": 174.21,
     "inflow": 0.12,
     "outflow": 0.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1104": {
     "rate": 77.7,
     "level": 120.99,
     "inflow": 0.91,
     "outflow": 0.91,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1105": {
     "rate": 0,
-    "level": 726.34,
-    "inflow": 1,
-    "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 726.23,
+    "inflow": 0.7,
+    "outflow": 1.1,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1106": {
     "rate": 0,
     "level": 1453.39,
     "inflow": 0.31,
-    "outflow": 0.3,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.29,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1107": {
     "rate": 0,
-    "level": 619.46,
+    "level": 619.44,
     "inflow": 1.61,
     "outflow": 1.78,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1108": {
     "rate": 0,
     "level": 262.66,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1109": {
     "rate": 0,
     "level": 879.56,
     "inflow": 2.3,
-    "outflow": 2.3,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 2.31,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1110": {
     "rate": 0,
-    "level": 378.52,
+    "level": 378.51,
     "inflow": 0.26,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1111": {
     "rate": 0,
     "level": 233.07,
     "inflow": 0.06,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1112": {
     "rate": 0,
-    "level": 287.52,
-    "inflow": 1.01,
-    "outflow": 0.81,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 287.51,
+    "inflow": 0.81,
+    "outflow": 0.6,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1113": {
     "rate": 0,
-    "level": 131.55,
+    "level": 131.53,
     "inflow": 0.07,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1114": {
     "rate": 0,
-    "level": 204.8,
-    "inflow": 8,
+    "level": 204.74,
+    "inflow": 2,
     "outflow": 7,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1115": {
     "rate": 0,
-    "level": 256.72,
-    "inflow": 4.93,
-    "outflow": 7.4,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 256.68,
+    "inflow": 7.98,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1116": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1117": {
     "rate": 0,
-    "level": 240.88,
-    "inflow": 8.86,
-    "outflow": 8.77,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 240.95,
+    "inflow": 8.62,
+    "outflow": 8.62,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1118": {
     "rate": 0,
-    "level": 109.4,
-    "inflow": 1.23,
+    "level": 109.44,
+    "inflow": 1.19,
     "outflow": 0.6,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1119": {
     "rate": 0,
     "level": 107.63,
     "inflow": 0.43,
     "outflow": 0.42,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1120": {
     "rate": 0,
-    "level": 409.24,
+    "level": 409.23,
     "inflow": 3.5,
     "outflow": 3.5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1121": {
     "rate": 0,
     "level": 491.23,
     "inflow": 4.58,
     "outflow": 0.62,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1122": {
     "rate": null,
@@ -2781,10 +2781,10 @@
   },
   "d1140": {
     "rate": 0,
-    "level": 22,
+    "level": 22.03,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1141": {
     "rate": null,
@@ -2865,38 +2865,38 @@
   },
   "d1152": {
     "rate": 0,
-    "level": 205.77,
-    "inflow": 0.2,
+    "level": 205.78,
+    "inflow": 3.5,
     "outflow": 0.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1153": {
     "rate": 0,
-    "level": 302.92,
-    "inflow": 0.27,
+    "level": 302.93,
+    "inflow": 0.37,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1154": {
-    "rate": 54.2,
-    "level": 41.66,
-    "inflow": 0.06,
+    "rate": 52.5,
+    "level": 41.58,
+    "inflow": 0.09,
     "outflow": 0.56,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1155": {
-    "rate": 83.9,
-    "level": 130.05,
+    "rate": 83.4,
+    "level": 130.01,
     "inflow": 0.5,
     "outflow": 0.5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1156": {
     "rate": 0,
-    "level": 151.49,
-    "inflow": 10.74,
-    "outflow": 10.58,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 151.57,
+    "inflow": 11.78,
+    "outflow": 11.78,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1157": {
     "rate": null,
@@ -2921,66 +2921,66 @@
   },
   "d1160": {
     "rate": 0,
-    "level": 118.9,
+    "level": 118.88,
     "inflow": 11.6,
-    "outflow": 11.6,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 11.5,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1161": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1162": {
     "rate": 0,
-    "level": 142.17,
-    "inflow": 0.35,
+    "level": 142.18,
+    "inflow": 0.32,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1163": {
     "rate": 0,
-    "level": 171.38,
+    "level": 171.39,
     "inflow": 0.24,
-    "outflow": 0.23,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.24,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1164": {
-    "rate": 65.5,
-    "level": 308.73,
-    "inflow": 2.96,
-    "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 65.6,
+    "level": 308.77,
+    "inflow": 2.67,
+    "outflow": 1.01,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1165": {
     "rate": 0,
     "level": 46.83,
     "inflow": 0.52,
     "outflow": 0.52,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1166": {
     "rate": 0,
-    "level": 135.91,
+    "level": 136.03,
     "inflow": 1,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1167": {
     "rate": 0,
     "level": 277.04,
     "inflow": 0.06,
     "outflow": 0.05,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1168": {
     "rate": 100,
-    "level": 273.67,
+    "level": 273.69,
     "inflow": 1.14,
     "outflow": 0.28,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1169": {
     "rate": null,
@@ -2998,584 +2998,584 @@
   },
   "d1171": {
     "rate": 0,
-    "level": 93.81,
-    "inflow": 10.5,
-    "outflow": 27,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 94.42,
+    "inflow": 44,
+    "outflow": 27.2,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1172": {
     "rate": 0,
     "level": 276,
     "inflow": 0,
     "outflow": 2.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1173": {
     "rate": 0,
     "level": 306.72,
     "inflow": 14.67,
     "outflow": 14.67,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1174": {
-    "rate": 84.4,
-    "level": 361.12,
-    "inflow": 8.86,
-    "outflow": 14.22,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 84,
+    "level": 361.04,
+    "inflow": 8.96,
+    "outflow": 14.32,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1175": {
     "rate": 0,
-    "level": 355.56,
-    "inflow": 0.54,
-    "outflow": 0.47,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 355.52,
+    "inflow": 0.5,
+    "outflow": 0.15,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1176": {
     "rate": 0,
     "level": 360.04,
     "inflow": 0,
     "outflow": 0.51,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1177": {
     "rate": 0,
-    "level": 172.44,
-    "inflow": 2.13,
+    "level": 172.29,
+    "inflow": 2.87,
     "outflow": 4.37,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1178": {
     "rate": 95,
-    "level": 35.98,
-    "inflow": 0.11,
+    "level": 36.01,
+    "inflow": 0,
     "outflow": 0.11,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1179": {
     "rate": 0,
     "level": 105.9,
     "inflow": 0,
-    "outflow": 0.24,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.25,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1180": {
     "rate": 0,
-    "level": 183.38,
+    "level": 183.26,
     "inflow": 8.5,
     "outflow": 10.5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1181": {
     "rate": 100,
     "level": 65.02,
     "inflow": 0.67,
-    "outflow": 0.55,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.68,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1182": {
     "rate": 0,
-    "level": 149.09,
-    "inflow": 1,
-    "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 149.08,
+    "inflow": 0.9,
+    "outflow": 0.9,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1183": {
     "rate": 0,
-    "level": 113.82,
-    "inflow": 0.7,
-    "outflow": 0.91,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 113.79,
+    "inflow": 0.39,
+    "outflow": 0.92,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1184": {
     "rate": 0,
-    "level": 42.25,
-    "inflow": 0.49,
-    "outflow": 0.49,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 42.24,
+    "inflow": 0.46,
+    "outflow": 0.46,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1185": {
     "rate": 0,
     "level": 119.86,
     "inflow": 0.2,
     "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1186": {
     "rate": 0,
-    "level": 31.81,
+    "level": 31.8,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1187": {
     "rate": 0,
-    "level": 102.03,
-    "inflow": 3.2,
+    "level": 101.97,
+    "inflow": 3.8,
     "outflow": 5.8,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1188": {
     "rate": 0,
-    "level": 300.94,
-    "inflow": 1.1,
-    "outflow": 1.1,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 300.99,
+    "inflow": 1.11,
+    "outflow": 1.11,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1189": {
     "rate": 0,
-    "level": 42.87,
-    "inflow": 4.93,
-    "outflow": 4.93,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 42.95,
+    "inflow": 5.03,
+    "outflow": 4.42,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1190": {
     "rate": 0,
-    "level": 250.75,
-    "inflow": 0.57,
+    "level": 250.79,
+    "inflow": 0.58,
     "outflow": 0.5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1191": {
     "rate": 0,
     "level": 75.34,
     "inflow": 0.26,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1192": {
     "rate": 0,
-    "level": 195.65,
-    "inflow": 0.14,
-    "outflow": 0.14,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 195.63,
+    "inflow": 0.29,
+    "outflow": 0.29,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1193": {
     "rate": 0,
-    "level": 74.06,
-    "inflow": 4.99,
-    "outflow": 4.98,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 74.07,
+    "inflow": 5.8,
+    "outflow": 5.8,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1194": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1195": {
     "rate": 0,
-    "level": 186.39,
-    "inflow": 0.36,
+    "level": 186.38,
+    "inflow": 0.04,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1196": {
     "rate": 96.6,
     "level": 190.48,
     "inflow": 0.43,
     "outflow": 0.29,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1197": {
     "rate": 0,
-    "level": 91.28,
-    "inflow": 5.55,
-    "outflow": 5.55,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 91.32,
+    "inflow": 5.88,
+    "outflow": 5.88,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1198": {
     "rate": 0,
     "level": 750.82,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1199": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1200": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1201": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1202": {
     "rate": 0,
     "level": 56.44,
     "inflow": 0.06,
     "outflow": 0.06,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1203": {
     "rate": 0,
     "level": 98.23,
     "inflow": 0.44,
     "outflow": 0.44,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1204": {
     "rate": 0,
     "level": 145.33,
     "inflow": 0.05,
     "outflow": 0.05,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1205": {
     "rate": 0,
     "level": 100.68,
     "inflow": 0.1,
     "outflow": 0.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1206": {
     "rate": 0,
     "level": 111.07,
     "inflow": 0.09,
     "outflow": 0.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1207": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1208": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1209": {
     "rate": 0,
     "level": 222.55,
     "inflow": 0.72,
-    "outflow": 0.74,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.73,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1210": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1211": {
     "rate": 0,
-    "level": 181.62,
-    "inflow": 0.46,
+    "level": 181.65,
+    "inflow": 0.5,
     "outflow": 0.31,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1212": {
     "rate": 0,
     "level": 180.48,
     "inflow": 0.24,
     "outflow": 0.3,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1213": {
     "rate": 0,
-    "level": 319.87,
-    "inflow": 0.35,
-    "outflow": 0.35,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 319.86,
+    "inflow": 0.33,
+    "outflow": 0.33,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1214": {
     "rate": 100,
-    "level": 103.58,
-    "inflow": 4.12,
-    "outflow": 1.55,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 103.57,
+    "inflow": 1.09,
+    "outflow": 3.23,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1215": {
     "rate": 100,
-    "level": 127.14,
-    "inflow": 1.57,
-    "outflow": 1.09,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 127.1,
+    "inflow": 0.42,
+    "outflow": 0.65,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1216": {
-    "rate": 95.6,
-    "level": 172.75,
-    "inflow": 0.63,
+    "rate": 96,
+    "level": 172.77,
+    "inflow": 0.62,
     "outflow": 0.15,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1217": {
     "rate": 96.2,
-    "level": 67.2,
-    "inflow": 0.78,
+    "level": 67.19,
+    "inflow": 2.67,
     "outflow": 0.8,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1218": {
-    "rate": 87.3,
-    "level": 157.29,
-    "inflow": 0.72,
+    "rate": 88.5,
+    "level": 157.36,
+    "inflow": 0.34,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1219": {
     "rate": 94,
     "level": 20.88,
-    "inflow": 2.03,
-    "outflow": 0.59,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 0.76,
+    "outflow": 0.58,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1220": {
-    "rate": 85.6,
-    "level": 94.69,
-    "inflow": 1.99,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 85.9,
+    "level": 94.72,
+    "inflow": 2.38,
+    "outflow": 3.78,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1221": {
     "rate": 92.4,
     "level": 38.29,
     "inflow": 7.47,
     "outflow": 7.8,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1222": {
     "rate": 100,
     "level": 86.53,
     "inflow": 0.24,
     "outflow": 0.24,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1223": {
-    "rate": 93.3,
-    "level": 61.36,
+    "rate": 93.7,
+    "level": 61.37,
     "inflow": 0.03,
     "outflow": 0.03,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1224": {
     "rate": 91,
-    "level": 185.12,
-    "inflow": 2.53,
+    "level": 185.13,
+    "inflow": 2.48,
     "outflow": 2.01,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1225": {
     "rate": 99.4,
     "level": 202.45,
     "inflow": 0.26,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1226": {
     "rate": 100,
     "level": 123.7,
     "inflow": 0.34,
     "outflow": 0.32,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1227": {
     "rate": 0,
-    "level": 227.89,
-    "inflow": 6.2,
+    "level": 227.72,
+    "inflow": 7.3,
     "outflow": 7.3,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1228": {
-    "rate": 80.9,
-    "level": 88.93,
-    "inflow": 15.53,
-    "outflow": 27.05,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 81,
+    "level": 88.97,
+    "inflow": 14.5,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1229": {
     "rate": 61.2,
     "level": 20.79,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1230": {
     "rate": 0,
-    "level": 187.1,
+    "level": 187.17,
     "inflow": 2,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1231": {
     "rate": 96.7,
-    "level": 136.33,
-    "inflow": 1.06,
-    "outflow": 1.06,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 136.34,
+    "inflow": 1.23,
+    "outflow": 1.23,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1232": {
-    "rate": 88.4,
-    "level": 100.31,
-    "inflow": 1.42,
-    "outflow": 2.94,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 88.2,
+    "level": 100.26,
+    "inflow": 1.61,
+    "outflow": 2.97,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1233": {
     "rate": 82.2,
     "level": 214.83,
     "inflow": 1.6,
-    "outflow": 1.59,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 1.6,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1234": {
     "rate": 100,
     "level": 98.22,
     "inflow": 0.59,
     "outflow": 0.59,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1235": {
     "rate": 0,
-    "level": 41.31,
-    "inflow": 1.72,
-    "outflow": 1.3,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 41.33,
+    "inflow": 1.74,
+    "outflow": 1.39,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1236": {
     "rate": 87.7,
     "level": 127.11,
-    "inflow": 2.73,
-    "outflow": 2.73,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 2.74,
+    "outflow": 2.74,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1237": {
     "rate": 98.7,
     "level": 64.19,
     "inflow": 0.45,
     "outflow": 0.45,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1238": {
     "rate": 100,
     "level": 98.38,
     "inflow": 0.09,
     "outflow": 0.09,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1239": {
     "rate": 99.1,
     "level": 36.65,
     "inflow": 0.22,
     "outflow": 0.22,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1240": {
-    "rate": 89.3,
-    "level": 266.42,
-    "inflow": 8.64,
+    "rate": 89.4,
+    "level": 266.45,
+    "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1241": {
     "rate": 51.6,
     "level": 320.08,
     "inflow": 5.34,
     "outflow": 5.34,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1242": {
     "rate": 0,
-    "level": 79.33,
-    "inflow": 6.16,
-    "outflow": 9.24,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 79.36,
+    "inflow": 5.05,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1243": {
-    "rate": 48.1,
-    "level": 12.86,
-    "inflow": 0.01,
+    "rate": 48.3,
+    "level": 12.87,
+    "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1244": {
     "rate": 97.9,
     "level": 45.56,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1245": {
     "rate": 95.5,
     "level": 57.33,
     "inflow": 0.07,
-    "outflow": 0.03,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1246": {
     "rate": 0,
-    "level": 309.3,
+    "level": 309.31,
     "inflow": 3.04,
-    "outflow": 2.97,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 3.01,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1247": {
     "rate": 0,
-    "level": 323.22,
-    "inflow": 1.68,
+    "level": 323.24,
+    "inflow": 0.2,
     "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1248": {
     "rate": 0,
-    "level": 349.79,
-    "inflow": 3.06,
-    "outflow": 3.06,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 349.78,
+    "inflow": 2.56,
+    "outflow": 2.56,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1249": {
     "rate": 0,
     "level": 247.09,
     "inflow": 0.12,
     "outflow": 0.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1250": {
     "rate": 0,
-    "level": 253.85,
+    "level": 253.86,
     "inflow": 0.17,
     "outflow": 0.17,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1251": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1252": {
-    "rate": 23.4,
-    "level": 419.54,
-    "inflow": 8.99,
+    "rate": 23.7,
+    "level": 419.61,
+    "inflow": 9.69,
     "outflow": 7.62,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1253": {
     "rate": 100,
     "level": 83.11,
     "inflow": 0.2,
     "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1254": {
     "rate": null,
@@ -3586,423 +3586,423 @@
   },
   "d1255": {
     "rate": 0,
-    "level": 71.86,
-    "inflow": 0.71,
-    "outflow": 0.75,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 71.85,
+    "inflow": 0.5,
+    "outflow": 0.5,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1256": {
     "rate": 0,
     "level": 110.7,
     "inflow": 0.04,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1257": {
     "rate": 0,
-    "level": 100.55,
+    "level": 100.47,
     "inflow": 0.07,
     "outflow": 0.18,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1258": {
     "rate": 0,
     "level": 461.84,
-    "inflow": 2,
+    "inflow": 1.7,
     "outflow": 1.5,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1259": {
     "rate": 0,
-    "level": 9.53,
-    "inflow": 29.75,
-    "outflow": 29.75,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 9.56,
+    "inflow": 31.06,
+    "outflow": 29.78,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1260": {
-    "rate": 38.4,
-    "level": 282.54,
-    "inflow": 16.52,
-    "outflow": 20,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 38.6,
+    "level": 282.71,
+    "inflow": 0,
+    "outflow": 7.7,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1261": {
     "rate": 0,
-    "level": 208.74,
+    "level": 208.24,
     "inflow": 0,
-    "outflow": 15.3,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 14.6,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1262": {
     "rate": 0,
-    "level": 190.78,
-    "inflow": 1.58,
-    "outflow": 1.45,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 190.79,
+    "inflow": 1.61,
+    "outflow": 1.51,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1263": {
     "rate": 0,
     "level": 3.6,
-    "inflow": 208.98,
-    "outflow": 203.52,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 206.78,
+    "outflow": 200.69,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1264": {
     "rate": 0,
-    "level": 224.09,
-    "inflow": 0.71,
+    "level": 224.08,
+    "inflow": 0.12,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1265": {
     "rate": 83.1,
     "level": 236.77,
     "inflow": 0.34,
     "outflow": 0.34,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1266": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1267": {
     "rate": 0,
     "level": 323.55,
     "inflow": 1.44,
     "outflow": 1.43,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1268": {
     "rate": 90.6,
     "level": 155,
     "inflow": 1.08,
-    "outflow": 0.88,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.89,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1269": {
     "rate": 0,
-    "level": 69.11,
+    "level": 69.12,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1270": {
     "rate": 0,
-    "level": 335.53,
-    "inflow": 5.57,
-    "outflow": 5.81,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 335.48,
+    "inflow": 4.66,
+    "outflow": 5.76,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1271": {
     "rate": 0,
-    "level": 222.08,
-    "inflow": 3.11,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 221.93,
+    "inflow": 3.19,
+    "outflow": 7.79,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1272": {
     "rate": 0,
-    "level": 105.67,
+    "level": 107.18,
     "inflow": 0,
-    "outflow": 2.56,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 9.3,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1273": {
     "rate": 0,
-    "level": 97.84,
-    "inflow": 3.57,
-    "outflow": 3.52,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 97.83,
+    "inflow": 3.47,
+    "outflow": 3.47,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1274": {
     "rate": 0,
-    "level": 99.05,
-    "inflow": 6.91,
-    "outflow": 6.92,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 98.98,
+    "inflow": 6.23,
+    "outflow": 6.2,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1275": {
     "rate": 0,
-    "level": 131.28,
-    "inflow": 1.13,
-    "outflow": 1.36,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 131.24,
+    "inflow": 1.03,
+    "outflow": 1.26,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1276": {
     "rate": 0,
     "level": 87.63,
-    "inflow": 1.6,
+    "inflow": 1.55,
     "outflow": 1.6,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1277": {
     "rate": 0,
-    "level": 132.13,
+    "level": 132.07,
     "inflow": 10.29,
-    "outflow": 10.75,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 10.73,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1278": {
     "rate": 0,
-    "level": 326.76,
-    "inflow": 3.69,
-    "outflow": 3.7,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 326.77,
+    "inflow": 3.68,
+    "outflow": 3.63,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1279": {
     "rate": 0,
-    "level": 43.26,
-    "inflow": 0.58,
-    "outflow": 0.58,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 43.25,
+    "inflow": 0.55,
+    "outflow": 0.55,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1280": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1281": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1282": {
     "rate": 0,
     "level": 191.47,
-    "inflow": 1.2,
-    "outflow": 1.12,
-    "updatedAt": "2026/12/31 02:50"
+    "inflow": 1.3,
+    "outflow": 1.1,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1283": {
     "rate": 0,
-    "level": 83.1,
+    "level": 83.12,
     "inflow": 0.56,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1284": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1285": {
     "rate": 0,
     "level": 289.84,
-    "inflow": 0.15,
+    "inflow": 0.21,
     "outflow": 0.14,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1286": {
     "rate": 0,
-    "level": 105.3,
-    "inflow": 4.09,
-    "outflow": 6.22,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 105.15,
+    "inflow": 4.21,
+    "outflow": 5.24,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1287": {
     "rate": 0,
     "level": 60.42,
-    "inflow": 7.76,
+    "inflow": 7.87,
     "outflow": 7.76,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1288": {
     "rate": 0,
     "level": 210.11,
     "inflow": 1.1,
     "outflow": 1.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1289": {
     "rate": 0,
     "level": 171.03,
     "inflow": 0.02,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1290": {
     "rate": 0,
-    "level": 213.41,
+    "level": 213.43,
     "inflow": 0.6,
     "outflow": 0.1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1291": {
     "rate": 0,
     "level": 522.65,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1292": {
     "rate": 0,
     "level": 110.42,
     "inflow": 1,
     "outflow": 1,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1293": {
     "rate": 0,
     "level": 320.46,
-    "inflow": 0.94,
+    "inflow": 0.11,
     "outflow": 0.11,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1294": {
     "rate": 0,
     "level": 294.72,
     "inflow": 0,
     "outflow": 0.46,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1295": {
     "rate": 99,
     "level": 14.93,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1296": {
     "rate": 100,
     "level": 3.9,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1297": {
-    "rate": 101.1,
-    "level": 161.14,
+    "rate": 101,
+    "level": 161.13,
     "inflow": 0.08,
     "outflow": 0.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1298": {
     "rate": 0,
     "level": 9.5,
-    "inflow": 0.23,
+    "inflow": 0.24,
     "outflow": 0.32,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1299": {
-    "rate": 85.7,
-    "level": 305.79,
-    "inflow": 4.92,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 84.7,
+    "level": 305.65,
+    "inflow": 0.02,
+    "outflow": 10.83,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1300": {
     "rate": 0,
-    "level": 233.47,
+    "level": 234.7,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1301": {
     "rate": 0,
     "level": 234.77,
-    "inflow": 1.72,
+    "inflow": 1.45,
     "outflow": 1.72,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1302": {
     "rate": 102.8,
     "level": 117.9,
     "inflow": 0.23,
     "outflow": 0.23,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1303": {
     "rate": 103.4,
     "level": 281.03,
     "inflow": 0.02,
     "outflow": 0.02,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1304": {
     "rate": 0,
     "level": 0,
     "inflow": 5,
     "outflow": 5,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1305": {
     "rate": 0,
-    "level": 5.94,
+    "level": 5.89,
     "inflow": 3,
     "outflow": 3,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1306": {
-    "rate": 98.4,
-    "level": 199.74,
-    "inflow": 0.45,
+    "rate": 98.9,
+    "level": 199.82,
+    "inflow": 0.61,
     "outflow": 0.25,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1307": {
     "rate": 104.7,
     "level": 123.17,
     "inflow": 0.97,
-    "outflow": 0.98,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.99,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1308": {
     "rate": 0,
     "level": 133.68,
     "inflow": 0.8,
-    "outflow": 0.6,
-    "updatedAt": "2026/12/31 02:50"
+    "outflow": 0.61,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1309": {
     "rate": 86.6,
     "level": 101.83,
-    "inflow": 1.54,
-    "outflow": 1.54,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 1.53,
+    "outflow": 1.53,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1310": {
     "rate": 76.1,
     "level": 212.5,
-    "inflow": 1.29,
+    "inflow": 0.05,
     "outflow": 0.05,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1311": {
     "rate": 54.2,
-    "level": 330.8,
+    "level": 330.82,
     "inflow": 0.45,
     "outflow": 0.45,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1312": {
     "rate": 0,
-    "level": 371.17,
-    "inflow": 9,
+    "level": 0,
+    "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1313": {
     "rate": 0,
-    "level": 274.16,
+    "level": 274.15,
     "inflow": 0.51,
-    "outflow": 0.5,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.47,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1314": {
     "rate": 0,
     "level": 199.4,
     "inflow": 0.57,
     "outflow": 0.57,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1315": {
     "rate": null,
@@ -4014,1548 +4014,1548 @@
   "d1316": {
     "rate": 0,
     "level": 385,
-    "inflow": 5,
+    "inflow": 5.3,
     "outflow": 5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1317": {
     "rate": 0,
-    "level": 36.2,
-    "inflow": 3.62,
-    "outflow": 0.21,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 35.94,
+    "inflow": 3.82,
+    "outflow": 0.2,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1318": {
     "rate": 0,
     "level": 124.51,
     "inflow": 0.59,
     "outflow": 0.59,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1319": {
     "rate": 0,
-    "level": 140.58,
-    "inflow": 7,
+    "level": 140.63,
+    "inflow": 6,
     "outflow": 6,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1320": {
     "rate": 0,
     "level": 151.39,
     "inflow": 0.26,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1321": {
     "rate": 0,
     "level": 397.28,
     "inflow": 0.11,
     "outflow": 0.11,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1322": {
     "rate": 0,
     "level": 157.94,
     "inflow": 1.37,
     "outflow": 1.37,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1323": {
     "rate": 0,
     "level": 148.7,
     "inflow": 0.18,
     "outflow": 0.18,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1324": {
     "rate": 0,
-    "level": 327.68,
-    "inflow": 10,
-    "outflow": 13,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 327.91,
+    "inflow": 18,
+    "outflow": 14,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1325": {
     "rate": 0,
-    "level": 329.1,
-    "inflow": 0.19,
+    "level": 329.11,
+    "inflow": 0.23,
     "outflow": 0.19,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1326": {
     "rate": 0,
-    "level": 361.23,
+    "level": 360.96,
     "inflow": 2,
     "outflow": 9.4,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1327": {
     "rate": 0,
-    "level": 445.55,
-    "inflow": 7,
-    "outflow": 7,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 445.4,
+    "inflow": 11,
+    "outflow": 16,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1328": {
     "rate": 0,
-    "level": 256.34,
-    "inflow": 3.48,
+    "level": 256.21,
+    "inflow": 4.04,
     "outflow": 0.15,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1329": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1330": {
     "rate": 0,
-    "level": 245.14,
+    "level": 245.13,
     "inflow": 5,
     "outflow": 5,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1331": {
     "rate": 57.3,
-    "level": 393.4,
-    "inflow": 0.86,
+    "level": 393.41,
+    "inflow": 0.08,
     "outflow": 0.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1332": {
     "rate": 0,
-    "level": 55.59,
+    "level": 56.04,
     "inflow": 0,
     "outflow": 24,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1333": {
     "rate": 0,
     "level": 233.08,
     "inflow": 0.49,
     "outflow": 0.49,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1334": {
     "rate": 0,
-    "level": 207.14,
-    "inflow": 0.11,
-    "outflow": 0.11,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 207.13,
+    "inflow": 0.1,
+    "outflow": 0.1,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1335": {
     "rate": 0,
     "level": 127.02,
     "inflow": 0.12,
     "outflow": 0.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1336": {
     "rate": 0,
     "level": 47.17,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1337": {
     "rate": 0,
-    "level": 31.76,
+    "level": 31.75,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1338": {
     "rate": 101.4,
     "level": 123.69,
     "inflow": 0.37,
     "outflow": 0.37,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1339": {
     "rate": 0,
     "level": 135.58,
     "inflow": 0.35,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1340": {
     "rate": 0,
     "level": 181.14,
-    "inflow": 1.54,
-    "outflow": 0.83,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 0.84,
+    "outflow": 0.84,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1341": {
     "rate": 0,
-    "level": 176.75,
+    "level": 0,
     "inflow": 1.2,
-    "outflow": 0.86,
-    "updatedAt": "2026/12/31 03:10"
+    "outflow": 0.87,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1342": {
-    "rate": 67.2,
-    "level": 157.11,
-    "inflow": 0.23,
+    "rate": 67.3,
+    "level": 157.12,
+    "inflow": 0.21,
     "outflow": 0.09,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1343": {
     "rate": 0,
-    "level": 292.27,
-    "inflow": 0.17,
-    "outflow": 0.17,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 292.26,
+    "inflow": 0.16,
+    "outflow": 0.15,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1344": {
     "rate": 0,
     "level": 286.87,
     "inflow": 0.05,
     "outflow": 0.05,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1345": {
     "rate": 0,
-    "level": 181.23,
-    "inflow": 3.28,
-    "outflow": 3.28,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 0,
+    "inflow": 0,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1346": {
     "rate": 0,
     "level": 176.88,
     "inflow": 0.06,
     "outflow": 0.06,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1347": {
     "rate": 0,
     "level": 172.08,
     "inflow": 0.12,
     "outflow": 0.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1348": {
     "rate": 0,
-    "level": 175.35,
+    "level": 175.34,
     "inflow": 0.03,
     "outflow": 0.03,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1349": {
     "rate": 0,
     "level": 114.01,
     "inflow": 0.01,
     "outflow": 0.01,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1350": {
     "rate": 0,
     "level": 191,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1351": {
     "rate": 0,
     "level": 163.46,
     "inflow": 0.08,
     "outflow": 0.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1352": {
     "rate": 0,
     "level": 163.47,
     "inflow": 0.01,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1353": {
     "rate": 0,
     "level": 175.58,
     "inflow": 0.11,
     "outflow": 0.11,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1354": {
     "rate": 0,
     "level": 259.5,
     "inflow": 0.22,
-    "outflow": 0.2,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.23,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1355": {
     "rate": 0,
-    "level": 111.57,
+    "level": 111.59,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1356": {
     "rate": 0,
-    "level": 126.83,
-    "inflow": 0.9,
-    "outflow": 0.9,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 126.82,
+    "inflow": 0.6,
+    "outflow": 0.6,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1357": {
     "rate": 0,
-    "level": 463.54,
-    "inflow": 4.03,
+    "level": 463.5,
+    "inflow": 2.44,
     "outflow": 4.03,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1358": {
     "rate": 0,
-    "level": 140.35,
+    "level": 140.34,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1359": {
     "rate": 0,
-    "level": 211.5,
-    "inflow": 0.04,
-    "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 211.49,
+    "inflow": 0.03,
+    "outflow": 0.03,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1360": {
     "rate": 0,
-    "level": 129.35,
-    "inflow": 1.29,
-    "outflow": 1.29,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 129.34,
+    "inflow": 1.23,
+    "outflow": 1.23,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1361": {
     "rate": 0,
     "level": 101.5,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1362": {
     "rate": 0,
-    "level": 499.54,
+    "level": 499.78,
     "inflow": 7,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1363": {
     "rate": 1.5,
     "level": 437.44,
     "inflow": 59.36,
     "outflow": 59.36,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1364": {
     "rate": 100,
     "level": 138.18,
     "inflow": 1.43,
     "outflow": 1.39,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1365": {
     "rate": 0,
     "level": 139.72,
     "inflow": 4.07,
     "outflow": 4.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1366": {
     "rate": 0,
     "level": 144.03,
     "inflow": 0.57,
     "outflow": 1.29,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1367": {
     "rate": 0,
-    "level": 501.55,
+    "level": 501.47,
     "inflow": 6,
     "outflow": 8,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1368": {
     "rate": 0,
     "level": 323.96,
     "inflow": 3,
     "outflow": 3,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1369": {
     "rate": 0,
-    "level": 378.82,
+    "level": 379.14,
     "inflow": 9,
     "outflow": 8,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1370": {
     "rate": 0,
-    "level": 205.55,
+    "level": 205.93,
     "inflow": 14,
     "outflow": 12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1371": {
     "rate": 0,
-    "level": 750.71,
-    "inflow": 4,
+    "level": 750.73,
+    "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1372": {
     "rate": 0,
-    "level": 516.58,
-    "inflow": 8,
-    "outflow": 10,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 516.5,
+    "inflow": 2,
+    "outflow": 14,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1373": {
     "rate": 0,
-    "level": 305.84,
-    "inflow": 2.42,
-    "outflow": 1.24,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 306.01,
+    "inflow": 2.86,
+    "outflow": 1.25,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1374": {
     "rate": 100,
     "level": 337.42,
-    "inflow": 4.73,
-    "outflow": 4.76,
-    "updatedAt": "2026/12/31 03:00"
+    "inflow": 4.09,
+    "outflow": 4.78,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1375": {
-    "rate": 36.6,
-    "level": 244.15,
-    "inflow": 5.8,
-    "outflow": 16.15,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 36.7,
+    "level": 244.2,
+    "inflow": 6.53,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1376": {
     "rate": 0,
-    "level": 184.28,
+    "level": 184.33,
     "inflow": 0,
     "outflow": 0.58,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1377": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1378": {
     "rate": 100,
-    "level": 282.93,
-    "inflow": 1.88,
-    "outflow": 1.88,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 282.92,
+    "inflow": 1.81,
+    "outflow": 1.81,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1379": {
-    "rate": 43.9,
-    "level": 40.79,
-    "inflow": 42.03,
-    "outflow": 44.22,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 43.3,
+    "level": 40.76,
+    "inflow": 41.86,
+    "outflow": 41.57,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1380": {
     "rate": 100,
-    "level": 100.07,
-    "inflow": 3.69,
-    "outflow": 5.44,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 99.94,
+    "inflow": 3.4,
+    "outflow": 5.47,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1381": {
-    "rate": 95.3,
-    "level": 568.74,
-    "inflow": 4.5,
-    "outflow": 0.42,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 95.4,
+    "level": 568.75,
+    "inflow": 0.45,
+    "outflow": 0.43,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1382": {
     "rate": 100,
-    "level": 263.33,
-    "inflow": 1.14,
-    "outflow": 1.29,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 263.31,
+    "inflow": 1.08,
+    "outflow": 1.22,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1383": {
-    "rate": 7.8,
-    "level": 888.01,
+    "rate": 8.3,
+    "level": 888.06,
     "inflow": 2.9,
     "outflow": 2.9,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1384": {
     "rate": 0,
-    "level": 335.61,
-    "inflow": 4.24,
-    "outflow": 12.4,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 335.45,
+    "inflow": 4.35,
+    "outflow": 12.6,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1385": {
     "rate": 0,
-    "level": 335.26,
-    "inflow": 1.19,
-    "outflow": 1.87,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 0,
+    "inflow": 0,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1386": {
     "rate": 0,
-    "level": 100.65,
+    "level": 100.43,
     "inflow": 0,
-    "outflow": 36.67,
-    "updatedAt": "2026/12/31 02:50"
+    "outflow": 8.72,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1387": {
     "rate": 0,
-    "level": 38.57,
-    "inflow": 0.07,
-    "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 38.59,
+    "inflow": 0.19,
+    "outflow": 0.1,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1388": {
     "rate": 0,
-    "level": 305.52,
+    "level": 305.53,
     "inflow": 0,
-    "outflow": 0.52,
-    "updatedAt": "2026/12/31 02:50"
+    "outflow": 0.78,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1389": {
     "rate": 0,
     "level": 264.12,
-    "inflow": 0.21,
-    "outflow": 0.1,
-    "updatedAt": "2026/12/31 02:50"
+    "inflow": 0.13,
+    "outflow": 0.11,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1390": {
     "rate": 0,
-    "level": 115.41,
-    "inflow": 26.82,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 115.96,
+    "inflow": 34.37,
+    "outflow": 41.06,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1391": {
     "rate": 0,
-    "level": 74.96,
-    "inflow": 39.28,
-    "outflow": 31.4,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 75.2,
+    "inflow": 38.32,
+    "outflow": 31.37,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1392": {
     "rate": 0,
-    "level": 37.65,
+    "level": 37.94,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1393": {
     "rate": 0,
-    "level": 313.34,
-    "inflow": 1.21,
+    "level": 313.21,
+    "inflow": 1.36,
     "outflow": 0.14,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1394": {
     "rate": 0,
     "level": 48.09,
     "inflow": 0.31,
     "outflow": 0.31,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1395": {
     "rate": 0,
-    "level": 310.04,
-    "inflow": 1.71,
-    "outflow": 1.71,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 310.05,
+    "inflow": 2.14,
+    "outflow": 2.14,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1396": {
     "rate": 0,
     "level": 107.33,
     "inflow": 1.73,
     "outflow": 1.74,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1397": {
     "rate": 0,
-    "level": 259.09,
-    "inflow": 2.84,
-    "outflow": 2.84,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 259.1,
+    "inflow": 2.85,
+    "outflow": 2.92,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1398": {
     "rate": 0,
     "level": 155.44,
-    "inflow": 0.11,
+    "inflow": 0.16,
     "outflow": 0.05,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1399": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 1.82,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1400": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 4.24,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1401": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0.59,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1402": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 2.16,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1403": {
     "rate": 0,
-    "level": 288.8,
-    "inflow": 0.2,
-    "outflow": 11.52,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 288.62,
+    "inflow": 0,
+    "outflow": 0.2,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1404": {
     "rate": 0,
-    "level": 334.56,
-    "inflow": 1.9,
+    "level": 334.6,
+    "inflow": 2.83,
     "outflow": 0.23,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1405": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1406": {
     "rate": 0,
-    "level": 337.23,
-    "inflow": 3.38,
+    "level": 337.31,
+    "inflow": 3.17,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1407": {
     "rate": 0,
-    "level": 377.06,
-    "inflow": 2.85,
-    "outflow": 2.77,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 377.07,
+    "inflow": 3.37,
+    "outflow": 3.35,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1408": {
     "rate": 100,
     "level": 163.03,
     "inflow": 0.04,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1409": {
     "rate": 0,
-    "level": 263.04,
-    "inflow": 4.18,
+    "level": 262.89,
+    "inflow": 1.53,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1410": {
     "rate": 0,
-    "level": 110.74,
+    "level": 110.75,
     "inflow": 0.29,
-    "outflow": 0.29,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.3,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1411": {
     "rate": 0,
-    "level": 39.94,
-    "inflow": 5.89,
-    "outflow": 48.29,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 40.49,
+    "inflow": 69.49,
+    "outflow": 46.13,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1412": {
     "rate": 0,
-    "level": 249.2,
-    "inflow": 0.66,
+    "level": 249.22,
+    "inflow": 0.7,
     "outflow": 0.3,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1413": {
     "rate": 0,
     "level": 410.15,
     "inflow": 0.15,
     "outflow": 0.14,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1414": {
     "rate": 0,
-    "level": 0,
-    "inflow": 0,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 395.24,
+    "inflow": 1.84,
+    "outflow": 1.84,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1415": {
     "rate": 0,
     "level": 379.62,
     "inflow": 0.26,
     "outflow": 0.26,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1416": {
     "rate": 0,
-    "level": 315.84,
-    "inflow": 3.63,
+    "level": 315.85,
+    "inflow": 2,
     "outflow": 2,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1417": {
     "rate": 96.7,
     "level": 234.43,
-    "inflow": 4.74,
-    "outflow": 4.74,
-    "updatedAt": "2026/12/31 03:10"
+    "inflow": 4.76,
+    "outflow": 4.76,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1418": {
     "rate": 0,
-    "level": 609.41,
+    "level": 609.39,
     "inflow": 0.51,
-    "outflow": 0.67,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.68,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1419": {
-    "rate": 98.9,
-    "level": 453.68,
-    "inflow": 6.85,
+    "rate": 98.8,
+    "level": 453.65,
+    "inflow": 11.47,
     "outflow": 6.85,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1420": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1421": {
-    "rate": 89.7,
-    "level": 73.78,
+    "rate": 89.8,
+    "level": 73.79,
     "inflow": 5.45,
-    "outflow": 5.26,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 5.67,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1422": {
     "rate": 99.9,
     "level": 74.09,
-    "inflow": 1.13,
+    "inflow": 0.4,
     "outflow": 0.4,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1423": {
     "rate": 100,
-    "level": 131.94,
-    "inflow": 0.24,
-    "outflow": 0.24,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 131.95,
+    "inflow": 0.26,
+    "outflow": 0.26,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1424": {
-    "rate": 82.8,
-    "level": 31.01,
-    "inflow": 0,
+    "rate": 82.5,
+    "level": 30.99,
+    "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1425": {
     "rate": 37,
     "level": 62.19,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1426": {
     "rate": 0,
-    "level": 402.38,
-    "inflow": 2.93,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 402.4,
+    "inflow": 6.79,
+    "outflow": 7.54,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1427": {
-    "rate": 18.5,
-    "level": 184.17,
-    "inflow": 6.23,
-    "outflow": 5.45,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 19,
+    "level": 184.31,
+    "inflow": 6.29,
+    "outflow": 5.41,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1428": {
-    "rate": 38.2,
-    "level": 276.96,
-    "inflow": 3.44,
-    "outflow": 5.81,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 36.5,
+    "level": 276.73,
+    "inflow": 3.5,
+    "outflow": 5.83,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1429": {
     "rate": 0.8,
-    "level": 124.16,
-    "inflow": 2.9,
-    "outflow": 2.81,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 124.15,
+    "inflow": 2.82,
+    "outflow": 2.71,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1430": {
     "rate": 100,
-    "level": 295.49,
-    "inflow": 0.33,
-    "outflow": 0.33,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 295.48,
+    "inflow": 0.32,
+    "outflow": 0.32,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1431": {
     "rate": 0,
-    "level": 228.23,
-    "inflow": 2.69,
-    "outflow": 6.46,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 227.96,
+    "inflow": 9.87,
+    "outflow": 5.18,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1432": {
     "rate": 85.8,
-    "level": 199.79,
-    "inflow": 1.15,
+    "level": 199.8,
+    "inflow": 0.7,
     "outflow": 0.7,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1433": {
     "rate": 100,
     "level": 185.5,
     "inflow": 0.63,
     "outflow": 0.63,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1434": {
     "rate": 0,
-    "level": 158.06,
+    "level": 158.07,
     "inflow": 0.08,
     "outflow": 0.03,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1435": {
     "rate": 0,
-    "level": 143.85,
-    "inflow": 0.25,
-    "outflow": 0.25,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 143.84,
+    "inflow": 0.23,
+    "outflow": 0.23,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1436": {
     "rate": 0,
     "level": 363.65,
     "inflow": 0.69,
-    "outflow": 0.7,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.69,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1437": {
     "rate": 0,
     "level": 333.92,
     "inflow": 0.15,
     "outflow": 0.15,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1438": {
     "rate": 0,
-    "level": 233.08,
-    "inflow": 22,
+    "level": 233.21,
+    "inflow": 19,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1439": {
     "rate": 0,
-    "level": 109.59,
+    "level": 109.54,
     "inflow": 24,
     "outflow": 25,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1440": {
     "rate": 0,
-    "level": 154.02,
-    "inflow": 0,
-    "outflow": 23,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 152.78,
+    "inflow": 3,
+    "outflow": 22,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1441": {
     "rate": 0,
-    "level": 216.75,
-    "inflow": 9,
-    "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 217.01,
+    "inflow": 4.74,
+    "outflow": 12.01,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1442": {
     "rate": 0,
     "level": 384.95,
     "inflow": 2.79,
-    "outflow": 2.66,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 2.67,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1443": {
     "rate": 0,
-    "level": 492.17,
-    "inflow": 0.71,
+    "level": 492.15,
+    "inflow": 0.72,
     "outflow": 0.96,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1444": {
     "rate": 0,
-    "level": 116.73,
-    "inflow": 0.72,
-    "outflow": 0.72,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 116.72,
+    "inflow": 0.68,
+    "outflow": 0.67,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1445": {
     "rate": 100,
     "level": 201.22,
     "inflow": 1.69,
-    "outflow": 1.7,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 1.69,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1446": {
     "rate": 0,
-    "level": 395.74,
-    "inflow": 13.03,
-    "outflow": 17.8,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 395.7,
+    "inflow": 13.63,
+    "outflow": 17.15,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1447": {
     "rate": 0,
-    "level": 321.78,
-    "inflow": 16,
+    "level": 321.79,
+    "inflow": 18,
     "outflow": 18,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1448": {
     "rate": 99.7,
     "level": 87.97,
     "inflow": 0.03,
     "outflow": 0.04,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1449": {
     "rate": 0,
-    "level": 176.19,
-    "inflow": 0.85,
-    "outflow": 0.85,
-    "updatedAt": "2026/12/31 02:50"
+    "level": 176.2,
+    "inflow": 0.84,
+    "outflow": 0.82,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1450": {
     "rate": 0,
     "level": 536.92,
     "inflow": 0.11,
     "outflow": 0.09,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1451": {
     "rate": 0,
     "level": 99.81,
     "inflow": 1.83,
     "outflow": 1.87,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1452": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1453": {
     "rate": 0,
-    "level": 196.14,
-    "inflow": 14.86,
-    "outflow": 17.18,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 196.07,
+    "inflow": 0,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1454": {
     "rate": 0,
-    "level": 799.78,
-    "inflow": 0,
+    "level": 799.25,
+    "inflow": 8.45,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1455": {
     "rate": 0,
-    "level": 126.85,
-    "inflow": 14.79,
-    "outflow": 17.79,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 127.05,
+    "inflow": 0.6,
+    "outflow": 1.54,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1456": {
     "rate": 0,
-    "level": 118.05,
-    "inflow": 0,
+    "level": 118.41,
+    "inflow": -14.19,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1457": {
     "rate": 0,
-    "level": 75.19,
-    "inflow": 12.27,
-    "outflow": 12.86,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 75.63,
+    "inflow": 1.41,
+    "outflow": 1.41,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1458": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1459": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1460": {
     "rate": 0,
     "level": 262.5,
     "inflow": 0,
     "outflow": 1.66,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1461": {
     "rate": 0,
     "level": 317.69,
     "inflow": 0.11,
-    "outflow": 0.09,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 0.12,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1462": {
     "rate": 0,
-    "level": 461.98,
+    "level": 461.96,
     "inflow": 0.25,
     "outflow": 0.35,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1463": {
     "rate": 0,
     "level": 679.21,
     "inflow": 0.34,
     "outflow": 0.34,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1464": {
     "rate": 0,
-    "level": 74.13,
-    "inflow": 0.35,
+    "level": 74.12,
+    "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1465": {
     "rate": 0,
-    "level": 1115.46,
+    "level": 1115.47,
     "inflow": 0.06,
     "outflow": 0.05,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1466": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1467": {
     "rate": 0,
-    "level": 419.06,
-    "inflow": 3.37,
-    "outflow": 3.36,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 419.11,
+    "inflow": 3.71,
+    "outflow": 3.75,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1468": {
     "rate": 0,
-    "level": 324.35,
-    "inflow": 13.22,
-    "outflow": 14.19,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 323.92,
+    "inflow": 13.18,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1469": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1470": {
     "rate": 0,
     "level": 311.91,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1471": {
     "rate": 0,
-    "level": 49.36,
-    "inflow": 1.36,
-    "outflow": 16.32,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 49.52,
+    "inflow": 3.08,
+    "outflow": 16.34,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1472": {
     "rate": 0,
-    "level": 77,
+    "level": 76.97,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1473": {
     "rate": 0,
-    "level": 370.67,
-    "inflow": 8.54,
-    "outflow": 8.54,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 370.66,
+    "inflow": 8.53,
+    "outflow": 8.53,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1474": {
     "rate": 0,
-    "level": 567.34,
-    "inflow": 4.13,
-    "outflow": 6.08,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 567.29,
+    "inflow": 6.09,
+    "outflow": 6.09,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1475": {
     "rate": 0,
-    "level": 658.12,
-    "inflow": 2.96,
-    "outflow": 9.23,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 658.06,
+    "inflow": 0,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1476": {
     "rate": 0,
-    "level": 774.48,
-    "inflow": 0.06,
+    "level": 774.52,
+    "inflow": 1.24,
     "outflow": 0.06,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1477": {
     "rate": 0,
-    "level": 748.54,
+    "level": 748.57,
     "inflow": 0.8,
     "outflow": 0.48,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1478": {
     "rate": 0,
-    "level": 461.39,
-    "inflow": 1.92,
+    "level": 461,
+    "inflow": 2.04,
     "outflow": 0.14,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1479": {
     "rate": 0,
-    "level": 908.93,
+    "level": 908.92,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1480": {
     "rate": 0,
     "level": 213.11,
     "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1481": {
     "rate": 0,
     "level": 857.03,
     "inflow": 1.11,
     "outflow": 1.2,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1482": {
     "rate": 0,
-    "level": 1057.87,
-    "inflow": 6,
+    "level": 1058.02,
+    "inflow": 5.29,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1483": {
     "rate": 0,
-    "level": 949.5,
-    "inflow": 2.83,
-    "outflow": 17.1,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 948.82,
+    "inflow": 2.71,
+    "outflow": 17.89,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1484": {
     "rate": 0,
-    "level": 837.06,
-    "inflow": 24.93,
-    "outflow": 27.1,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 836.91,
+    "inflow": 25.9,
+    "outflow": 27.02,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1485": {
     "rate": 0,
-    "level": 839.38,
-    "inflow": -1.71,
+    "level": 839.14,
+    "inflow": -1.66,
     "outflow": 0,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1486": {
     "rate": 0,
     "level": 791.92,
-    "inflow": 27.1,
+    "inflow": 27.05,
     "outflow": 24.52,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1487": {
     "rate": 0,
     "level": 733.39,
     "inflow": 0.12,
     "outflow": 0.12,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1488": {
     "rate": 0,
     "level": 567.65,
     "inflow": 0.1,
     "outflow": 0.08,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1489": {
     "rate": 100,
-    "level": 122.67,
-    "inflow": 2.3,
-    "outflow": 2.12,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 122.68,
+    "inflow": 2.15,
+    "outflow": 2.15,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1490": {
     "rate": 0,
-    "level": 71.89,
-    "inflow": 34.57,
-    "outflow": 34.57,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 71.88,
+    "inflow": 38.48,
+    "outflow": 38.48,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1491": {
     "rate": 0,
-    "level": 571.3,
-    "inflow": 0.61,
+    "level": 571.27,
+    "inflow": 0.6,
     "outflow": 0.72,
-    "updatedAt": "2026/12/31 02:50"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1492": {
     "rate": 0,
     "level": 687.24,
     "inflow": 0.25,
     "outflow": 0.25,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1493": {
     "rate": 0,
-    "level": 502.97,
-    "inflow": 46.53,
-    "outflow": 41.98,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 503.03,
+    "inflow": 46.13,
+    "outflow": 42,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1494": {
     "rate": 0,
-    "level": 266.71,
-    "inflow": 69.88,
-    "outflow": 66.09,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 266.69,
+    "inflow": 68.27,
+    "outflow": 66.07,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1495": {
     "rate": 0,
-    "level": 311.33,
-    "inflow": 0.68,
-    "outflow": 20.79,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 310.57,
+    "inflow": 0,
+    "outflow": 20.68,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1496": {
-    "rate": 92.6,
-    "level": 649.5,
-    "inflow": 16.56,
-    "outflow": 16.73,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 92.5,
+    "level": 649.47,
+    "inflow": -10.76,
+    "outflow": 16.25,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1497": {
-    "rate": 13.5,
-    "level": 540.39,
-    "inflow": 3.14,
-    "outflow": 0.29,
-    "updatedAt": "2026/12/31 03:10"
+    "rate": 13.3,
+    "level": 540.34,
+    "inflow": 3.43,
+    "outflow": 4.85,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1498": {
     "rate": 70.3,
-    "level": 99.88,
-    "inflow": 1.06,
-    "outflow": 1.02,
-    "updatedAt": "2026/12/31 03:00"
+    "level": 99.89,
+    "inflow": 0.94,
+    "outflow": 1.05,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1499": {
-    "rate": 98.6,
-    "level": 80.94,
-    "inflow": 8.16,
-    "outflow": 3.01,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 99.1,
+    "level": 80.96,
+    "inflow": 4.61,
+    "outflow": 3.32,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1500": {
-    "rate": 71.8,
-    "level": 38.87,
+    "rate": 71.6,
+    "level": 38.86,
     "inflow": 0.65,
     "outflow": 1.31,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1501": {
-    "rate": 93.5,
-    "level": 166.88,
-    "inflow": 2.31,
+    "rate": 93.3,
+    "level": 166.87,
+    "inflow": 1.91,
     "outflow": 2.76,
-    "updatedAt": "2026/12/31 03:10"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1502": {
     "rate": 51.6,
     "level": 443.13,
     "inflow": 0.65,
     "outflow": 0.65,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1503": {
-    "rate": 81,
-    "level": 470.13,
-    "inflow": 1.24,
-    "outflow": 3.23,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 80.9,
+    "level": 470.1,
+    "inflow": 1.16,
+    "outflow": 3.26,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1504": {
     "rate": 25.1,
     "level": 247.83,
     "inflow": 1.11,
-    "outflow": 1.1,
-    "updatedAt": "2026/12/31 03:00"
+    "outflow": 1.13,
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1505": {
-    "rate": 62.1,
-    "level": 148.31,
-    "inflow": 18.04,
-    "outflow": 9,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 62.5,
+    "level": 148.34,
+    "inflow": 14.86,
+    "outflow": 8.98,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1506": {
     "rate": 0,
-    "level": 334.4,
-    "inflow": 1.86,
-    "outflow": 3.87,
-    "updatedAt": "2026/12/31 03:10"
+    "level": 334.62,
+    "inflow": 1.39,
+    "outflow": 0,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1507": {
     "rate": 58,
     "level": 81.17,
     "inflow": 0.4,
     "outflow": 0.4,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1508": {
-    "rate": 77.5,
-    "level": 164.34,
-    "inflow": 3.16,
-    "outflow": 1.08,
-    "updatedAt": "2026/12/31 03:00"
+    "rate": 78,
+    "level": 164.38,
+    "inflow": 2.99,
+    "outflow": 1,
+    "updatedAt": "2026/12/31 09:10"
   },
   "d1509": {
-    "rate": 26.4,
-    "level": 64.96,
-    "inflow": 0.28,
+    "rate": 26.3,
+    "level": 64.95,
+    "inflow": 0,
     "outflow": 0.28,
-    "updatedAt": "2026/12/31 03:00"
+    "updatedAt": "2026/12/31 09:00"
   },
   "d1510": {
-    "rate": 53.4,
-    "level": 118.65,
-    "inflow": 5.06,
-    "outflow": 5.22,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 53.3,
+    "level": 118.64,
+    "inflow": 5.21,
+    "outflow": 5.19,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1511": {
-    "rate": 45.3,
-    "level": 189.47,
-    "inflow": 2.5,
-    "outflow": 2.51,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 45.2,
+    "level": 189.45,
+    "inflow": 2.51,
+    "outflow": 2.5,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1512": {
     "rate": 100,
     "level": 26.01,
     "inflow": 0.07,
     "outflow": 0.07,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1513": {
-    "rate": 87.7,
-    "level": 162.3,
-    "inflow": 0.62,
+    "rate": 87.8,
+    "level": 162.31,
+    "inflow": 0.67,
     "outflow": 0.2,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1514": {
-    "rate": 95,
-    "level": 273.43,
-    "inflow": 0.57,
-    "outflow": 0.32,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 95.1,
+    "level": 273.44,
+    "inflow": 0.61,
+    "outflow": 0.31,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1515": {
     "rate": 100,
     "level": 312.05,
     "inflow": 0.1,
     "outflow": 0.1,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1516": {
-    "rate": 97.8,
-    "level": 97.38,
+    "rate": 97.9,
+    "level": 97.39,
     "inflow": 0.21,
-    "outflow": 0.22,
-    "updatedAt": "2026/12/30 18:00"
+    "outflow": 0.21,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1517": {
-    "rate": 56.1,
-    "level": 262,
-    "inflow": 2.77,
-    "outflow": 3.03,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 56,
+    "level": 261.98,
+    "inflow": 2.34,
+    "outflow": 3.04,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1518": {
     "rate": 100,
     "level": 98.06,
-    "inflow": 0.23,
+    "inflow": 0.12,
     "outflow": 0.21,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1519": {
     "rate": 100,
-    "level": 55.76,
-    "inflow": 0.26,
-    "outflow": 0.26,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 55.75,
+    "inflow": 0.23,
+    "outflow": 0.22,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1520": {
     "rate": 100,
-    "level": 243.1,
-    "inflow": 0.41,
-    "outflow": 0.41,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 243.11,
+    "inflow": 0.43,
+    "outflow": 0.44,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1521": {
     "rate": 59.3,
-    "level": 0,
-    "inflow": 0,
-    "outflow": 0,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 31.12,
+    "inflow": 0.01,
+    "outflow": 0.01,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1522": {
     "rate": 100,
     "level": 120.13,
     "inflow": 0.09,
     "outflow": 0.09,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1523": {
     "rate": 4.3,
-    "level": 316.42,
+    "level": 316.41,
     "inflow": 0.43,
     "outflow": 0.45,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1524": {
     "rate": 0,
     "level": 0,
     "inflow": 0,
     "outflow": 0,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1525": {
     "rate": 100,
-    "level": 358.09,
-    "inflow": 0.64,
-    "outflow": 0.64,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 358.08,
+    "inflow": 0,
+    "outflow": 0.62,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1526": {
     "rate": 0.2,
     "level": 169.33,
     "inflow": 4.39,
     "outflow": 4.39,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1527": {
-    "rate": 43.3,
-    "level": 189.14,
+    "rate": 43.9,
+    "level": 189.23,
     "inflow": 2.22,
     "outflow": 0,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1528": {
-    "rate": 99.8,
-    "level": 383.78,
-    "inflow": 1,
+    "rate": 99.6,
+    "level": 383.76,
+    "inflow": 0.17,
     "outflow": 1,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1529": {
-    "rate": 16.8,
-    "level": 469.67,
-    "inflow": 4.78,
+    "rate": 16.5,
+    "level": 469.6,
+    "inflow": 4.66,
     "outflow": 5.4,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1530": {
     "rate": 100,
     "level": 300.09,
-    "inflow": 1.16,
+    "inflow": 0.25,
     "outflow": 0.25,
-    "updatedAt": "2026/12/30 18:00"
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1531": {
-    "rate": 54.1,
-    "level": 245.81,
-    "inflow": 26.88,
-    "outflow": 29.29,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 53.9,
+    "level": 245.76,
+    "inflow": 25.55,
+    "outflow": 29.13,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1532": {
-    "rate": 99.1,
-    "level": 142.47,
-    "inflow": 2.69,
-    "outflow": 2.69,
-    "updatedAt": "2026/12/30 18:00"
+    "rate": 98.9,
+    "level": 142.46,
+    "inflow": 2.58,
+    "outflow": 2.57,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1533": {
     "rate": 100,
-    "level": 130.96,
-    "inflow": 1.46,
-    "outflow": 1.46,
-    "updatedAt": "2026/12/30 18:00"
+    "level": 130.94,
+    "inflow": 0.66,
+    "outflow": 1.4,
+    "updatedAt": "2026/12/31 00:00"
   },
   "d1534": {
-    "rate": 62.8,
-    "level": 177.74,
-    "inflow": 24.27,
-    "outflow": 25.83,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 62.5,
+    "level": 177.72,
+    "inflow": 17.42,
+    "outflow": 22.78,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d1535": {
     "rate": 28.1,
-    "level": 140.71,
-    "inflow": 5.83,
-    "outflow": 5.71,
-    "updatedAt": "2026/12/30 18:10"
+    "level": 140.72,
+    "inflow": 9.7,
+    "outflow": 5.7,
+    "updatedAt": "2026/12/31 00:10"
   },
   "d1536": {
-    "rate": 95.1,
-    "level": 974.62,
-    "inflow": 7.34,
-    "outflow": 13.85,
-    "updatedAt": "2026/12/30 18:10"
+    "rate": 95,
+    "level": 974.61,
+    "inflow": 2.45,
+    "outflow": 0.45,
+    "updatedAt": "2026/12/31 00:10"
   }
 }
